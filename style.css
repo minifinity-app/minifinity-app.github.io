@@ -34,7 +34,8 @@ p{font-size:15px;color:#575450;margin-top:6px}
 .stores img{display:block;height:var(--size)}
 .stores .play{height:calc(var(--size)*1.302)}
 .stores a:hover{opacity:.85}
-footer{border-top:1px solid #e9e3db;margin-top:48px;padding-top:22px;color:#706960;font-size:14px;gap:16px;flex-wrap:wrap}
+footer{border-top:1px solid #e9e3db;margin-top:48px;padding-top:22px;color:#706960;font-size:14px;gap:14px 24px;flex-wrap:wrap;justify-content:space-between}
+footer small{flex-basis:100%}
 footer small{letter-spacing:0}
 @media(max-width:760px){
 main{max-width:520px}
