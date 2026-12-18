@@ -3,121 +3,340 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>악마의 알람 | 미션을 안 하면 계속 울려요</title>
-<meta name="description" content="미션을 깨야 알람이 꺼지는 알람 앱. 스쿼트, 걷기, 수학 문제까지 13가지 미션으로 아침을 확실하게 깨워요.">
-<meta name="robots" content="noindex">
-<link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+<title>악마의 알람 | 미션을 풀어야 꺼지는 알람 앱</title>
+<meta name="description" content="미션을 풀어야 꺼지는 Android 알람 앱. 수학, 스쿼트, 걷기 등 13가지 미션으로 깨우고, 무음이어도 울리고, 다시 잠들면 또 깨워요. 무료.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://minifinity-app.github.io/apps/devils-alarm/">
+<link rel="alternate" hreflang="ko" href="https://minifinity-app.github.io/apps/devils-alarm/">
+<link rel="alternate" hreflang="en" href="https://minifinity-app.github.io/apps/devils-alarm/en/">
+<link rel="alternate" hreflang="x-default" href="https://minifinity-app.github.io/apps/devils-alarm/">
+<meta name="theme-color" content="#2ee6a6">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="Minifinity">
+<meta property="og:title" content="악마의 알람">
+<meta property="og:description" content="미션을 풀어야 꺼지는 알람. 무음이어도 울리고, 다시 잠들면 또 깨워요.">
+<meta property="og:url" content="https://minifinity-app.github.io/apps/devils-alarm/">
+<meta property="og:image" content="https://minifinity-app.github.io/apps/devils-alarm/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/icon-64.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../../assets/css/site.css">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://minifinity-app.github.io/#org",
+   "name": "Minifinity",
+   "url": "https://minifinity-app.github.io/",
+   "email": "minifinity.app@gmail.com",
+   "logo": "https://minifinity-app.github.io/assets/img/icon-512.png"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://minifinity-app.github.io/apps/devils-alarm/#page",
+   "url": "https://minifinity-app.github.io/apps/devils-alarm/",
+   "name": "악마의 알람 | 미션을 풀어야 꺼지는 알람 앱",
+   "description": "미션을 풀어야 꺼지는 Android 알람 앱. 수학, 스쿼트, 걷기 등 13가지 미션으로 깨우고, 무음이어도 울리고, 다시 잠들면 또 깨워요. 무료.",
+   "inLanguage": "ko",
+   "dateModified": "2026-12-18",
+   "about": {
+    "@id": "https://minifinity-app.github.io/apps/devils-alarm/#app"
+   },
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://minifinity-app.github.io/#site",
+    "name": "Minifinity",
+    "url": "https://minifinity-app.github.io/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Minifinity",
+     "item": "https://minifinity-app.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "악마의 알람",
+     "item": "https://minifinity-app.github.io/apps/devils-alarm/"
+    }
+   ]
+  },
+  {
+   "@type": [
+    "MobileApplication",
+    "SoftwareApplication"
+   ],
+   "@id": "https://minifinity-app.github.io/apps/devils-alarm/#app",
+   "name": "악마의 알람",
+   "alternateName": "Devil's Alarm",
+   "description": "악마의 알람(Devil's Alarm)은 미션을 끝내야 꺼지는 Android 알람 앱이에요. 수학 문제 풀기, 스쿼트, 걷기, QR 찍기 같은 13가지 미션으로 알람을 끄고 다시 잠드는 일을 막아 줘요. 휴대폰이 무음이어도 울리고, 알람을 끈 뒤에도 일어났는지 다시 확인해요.",
+   "url": "https://minifinity-app.github.io/apps/devils-alarm/",
+   "image": "https://minifinity-app.github.io/apps/devils-alarm/img/icon-512.png",
+   "screenshot": [
+    "https://minifinity-app.github.io/apps/devils-alarm/img/ko-home.webp",
+    "https://minifinity-app.github.io/apps/devils-alarm/img/ko-mission.webp",
+    "https://minifinity-app.github.io/apps/devils-alarm/img/ko-ring.webp",
+    "https://minifinity-app.github.io/apps/devils-alarm/img/ko-again.webp",
+    "https://minifinity-app.github.io/apps/devils-alarm/img/ko-video.webp",
+    "https://minifinity-app.github.io/apps/devils-alarm/img/ko-asmr.webp",
+    "https://minifinity-app.github.io/apps/devils-alarm/img/ko-check.webp"
+   ],
+   "operatingSystem": "Android 9.0 이상",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "Alarm clock",
+   "inLanguage": [
+    "ko",
+    "en"
+   ],
+   "isAccessibleForFree": true,
+   "featureList": [
+    "미션을 끝내야 꺼지는 알람",
+    "기상 미션 13가지: 수학, 기억력, 퍼즐, 상식 퀴즈, 따라 쓰기, 빨리 누르기, 리듬 말하기, 걷기, 흔들기, 스쿼트, 푸시업, QR/바코드 찍기, 물건 찾기",
+    "무음 모드에서도 울림",
+    "다시 잠들기 방지",
+    "영상 알람",
+    "ASMR 수면 소리와 꺼짐 예약",
+    "알람 점검",
+    "기상 기록 달력"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+   },
+   "author": {
+    "@id": "https://minifinity-app.github.io/#org"
+   },
+   "publisher": {
+    "@id": "https://minifinity-app.github.io/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://minifinity-app.github.io/apps/devils-alarm/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "악마의 알람은 무료인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. 미션, 소리, 영상, 수면 소리, 기록까지 모든 기능을 무료로 쓸 수 있어요. 앱에는 광고가 나오고, 광고를 없애는 PRO만 선택해서 구매할 수 있어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "일반 알람 앱과 무엇이 다른가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "버튼 한 번으로 꺼지지 않아요. 수학 문제를 풀거나 스쿼트를 하는 것처럼 정해 둔 미션을 끝내야 알람이 꺼져요. 끈 뒤에도 일어났는지 다시 물어보고, 대답이 없으면 또 울려요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "미션을 안 하면 정말 계속 울리나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. 미션을 끝내야 알람이 꺼져요. 알람 미루기는 알람마다 끄거나, 몇 분 뒤에 몇 번까지 미룰지 정할 수 있어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "미션 종류와 난이도를 바꿀 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. 알람 하나에 미션을 5개까지 고를 수 있고, 미션에 따라 난이도나 횟수를 정할 수 있어요. 고르기 전에 미리 해보기로 직접 해 볼 수 있어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "무음 모드에서도 울리나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. 휴대폰이 무음이어도 알람은 울려요. 다만 알람을 막는 설정이 있을 수 있으니 앱의 알람 점검에서 모두 켜짐인지 확인해 주세요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "휴대폰이 꺼져 있어도 울리나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 전원이 꺼져 있으면 울리지 않아요. 휴대폰을 다시 켜면 알람은 자동으로 다시 예약돼요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "알람이 안 울렸어요. 어떻게 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "앱의 알람 점검을 열어 꺼진 항목을 켜 주세요. 휴대폰 설정에서 앱을 강제로 종료하면, 앱을 다시 열 때까지 울리지 않아요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "카메라와 마이크를 꼭 허용해야 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 카메라는 QR/바코드 찍기와 물건 찾기 미션에만, 마이크는 리듬 말하기 미션에만 써요. 허용하지 않아도 다른 미션을 쓸 수 있어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "내 정보가 어딘가로 전송되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "알람, 기록, 추가한 파일은 휴대폰 안에만 저장돼요. 로그인도 없어요. 광고를 보여 주는 데 필요한 정보는 Google로 전송될 수 있고, 자세한 내용은 개인정보 처리방침에 있어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "어떤 휴대폰에서 쓸 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Android 9 이상 휴대폰에서 쓸 수 있어요. 아이폰은 지원하지 않아요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "언제 출시되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google Play 출시를 준비하고 있어요. 출시되면 이 페이지에 다운로드 버튼이 생겨요."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="head"><div class="wrap">
+  <a class="brand" href="./"><img src="img/icon-64.png" alt="" width="34" height="34">악마의 알람</a>
+  <nav class="nav" aria-label="페이지 안 이동"><a href="#missions">미션</a><a href="#features">기능</a><a href="#faq">자주 묻는 질문</a></nav>
+  <a class="lang" href="en/" lang="en" aria-label="English">EN</a>
+  <span class="pill">출시 예정</span>
+</div></header>
 <main id="main">
-<section class="hero on-blue" aria-labelledby="hero-title">
-  <div class="wrap">
-    <p class="hero-q">아침마다 알람 끄고 다시 눕는 사람들 필독</p>
-    <h1 id="hero-title"><span>무! 조! 건!</span><span>일! 어! 나!</span></h1>
-    <p class="hero-lead">미션을 깨야 알람이 꺼지는 알람 앱.<br>스쿼트, 걷기, 수학 문제까지 13가지 미션으로 아침을 확실하게 깨워요.</p>
-    <p class="hero-actions"><span class="badge-link" aria-disabled="true">Google Play 출시 예정</span></p>
-    <img src="../../assets/img/devils-alarm/01_home.jpg" alt="악마의 알람 홈 화면" width="360" style="max-width:100%;height:auto;border-radius:24px;margin-top:28px">
+<div class="hero"><div class="wrap">
+  <div class="hero-text">
+    <h1><span class="shout"><span>무! 조! 건!</span> <span>일! 어! 나!</span></span> <span class="h1-line">미션을 풀어야 꺼지는 알람 앱</span></h1>
+    <p class="lead">알람을 끄고 다시 잠든 적 있나요? 악마의 알람은 미션을 끝내야 꺼져요.</p>
+    <div class="cta"><span class="pill">Google Play 출시 예정</span><ul class="chips"><li>무료</li><li>Android 9 이상</li><li>로그인 없음</li></ul></div>
   </div>
-</section>
+  <div class="hero-stage">
+    <img class="hero-devil" src="img/devil.webp" width="488" height="305" alt="빨간 종과 박쥐 날개가 달린 까만 젤리 악마 캐릭터" fetchpriority="high">
+    <div class="phone"><img src="img/ko-home.webp" width="660" height="960" alt="악마의 알람" fetchpriority="high"></div>
+  </div>
+</div></div>
 
-<section class="section section--mist story" aria-labelledby="mission-title">
-  <div class="wrap">
-    <p class="pain">알람 끄는 버튼, 너무 쉽게 눌리죠?</p>
-    <h2 id="mission-title">미션을 안 하면 계속 울려요</h2>
-    <p class="lead">알람을 끄는 버튼은 없습니다. 미션을 완료해야만 소리가 멈춰요.<br>다시 눕는 선택지를 없앴습니다. 무음이어도 울리고, 안 울릴 설정이 있으면 알람 점검에서 미리 알려 줍니다.</p>
-    <img src="../../assets/img/devils-alarm/02_mission.jpg" alt="" width="360" loading="lazy" style="max-width:100%;height:auto;border-radius:24px;margin-top:24px">
-  </div>
-</section>
+<section class="what"><div class="wrap">
+  <h2>악마의 알람은 어떤 앱인가요?</h2>
+  <p class="body">악마의 알람(Devil&#x27;s Alarm)은 미션을 끝내야 꺼지는 Android 알람 앱이에요. 수학 문제 풀기, 스쿼트, 걷기, QR 찍기 같은 13가지 미션으로 알람을 끄고 다시 잠드는 일을 막아 줘요. 휴대폰이 무음이어도 울리고, 알람을 끈 뒤에도 일어났는지 다시 확인해요.</p>
+  <dl class="facts"><div><dt>가격</dt><dd>무료<small>광고 포함</small></dd></div><div><dt>지원 기기</dt><dd>Android 9 이상<small>휴대폰</small></dd></div><div><dt>미션</dt><dd>13가지<small>몸과 머리를 깨워요</small></dd></div><div><dt>계정</dt><dd>로그인 없음<small>기록은 휴대폰에만 저장</small></dd></div></dl>
+</div></section>
 
-<section class="section story" aria-labelledby="body-title">
-  <div class="wrap">
-    <p class="pain">침대에서 벗어나야 끝나요</p>
-    <h2 id="body-title">몸을 쓰는 미션 6가지</h2>
-    <p class="lead">푸시업, 스쿼트, 걷기, 흔들기, QR/바코드 찍기, 물건 찾기.<br>몸을 움직여야 알람이 꺼져요.</p>
-    <img src="../../assets/img/devils-alarm/03_ring.jpg" alt="" width="360" loading="lazy" style="max-width:100%;height:auto;border-radius:24px;margin-top:24px">
+<section class="row missions" id="missions"><div class="wrap">
+  <div class="stage"><div class="phone"><img src="img/ko-mission.webp" width="660" height="960" alt="기상 미션" loading="lazy" decoding="async"></div></div>
+  <div>
+    <span class="kicker" style="--k:#dcd5ff;--kt:#4a37c4">기상 미션</span>
+    <h2>미션을 안 하면 계속 울려요</h2>
+    <p class="body">알람을 끄는 방법은 하나, 미션을 끝내는 거예요. 알람마다 미션을 골라 두면 아침에 그 미션이 그대로 나와요.</p>
+    <div class="groups"><div><h3>머리 깨우기</h3><ul class="tags"><li>수학</li><li>기억력</li><li>퍼즐</li><li>상식 퀴즈</li></ul></div><div><h3>손과 입 깨우기</h3><ul class="tags"><li>따라 쓰기</li><li>빨리 누르기</li><li>리듬 말하기</li></ul></div><div><h3>몸 깨우기</h3><ul class="tags"><li>걷기</li><li>흔들기</li><li>스쿼트</li><li>푸시업</li></ul></div><div><h3>침대 밖으로</h3><ul class="tags"><li>QR/바코드 찍기</li><li>물건 찾기</li></ul></div></div>
   </div>
-</section>
+</div></section>
 
-<section class="section section--mist story" aria-labelledby="brain-title">
-  <div class="wrap">
-    <p class="pain">잠이 덜 깬 상태로는 못 풀어요</p>
-    <h2 id="brain-title">머리를 쓰는 미션 7가지</h2>
-    <p class="lead">수학, 기억력, 퍼즐, 상식 퀴즈, 따라 쓰기, 빨리 누르기, 리듬 말하기.<br>머리가 깨어나야 알람이 꺼져요.</p>
-    <img src="../../assets/img/devils-alarm/04_asking.jpg" alt="" width="360" loading="lazy" style="max-width:100%;height:auto;border-radius:24px;margin-top:24px">
+<div id="features">
+<section class="row flip" id="ring"><div class="wrap">
+  <div class="stage" style="--c:#ffe1e4"><div class="phone"><img src="img/ko-ring.webp" width="660" height="960" alt="알람이 울리는 화면: 오전 9시, 미션 시작 단추" loading="lazy" decoding="async"></div><img class="art r" src="img/s_ring.webp" width="620" height="348" alt="" loading="lazy" decoding="async"></div>
+  <div>
+    <span class="kicker" style="--k:#ffe1e4;--kt:#c40d22">알람 소리</span>
+    <h2>무음이어도 크게 울려요</h2>
+    <p class="body">휴대폰이 무음이나 진동이어도 알람은 소리를 내요. 시끄러운 소리, 부드러운 소리, 동기부여, 군대, 클래식, 동물 소리 가운데 골라요.</p>
+    <ul class="ticks"><li>무음·진동 모드에서도 울림</li><li>볼륨이 서서히 커지게 설정</li><li>내 음악 파일도 알람 소리로</li></ul>
   </div>
-</section>
+</div></section>
+<section class="row" id="again"><div class="wrap">
+  <div class="stage" style="--c:#fff0c2"><div class="phone"><img src="img/ko-again.webp" width="660" height="960" alt="일어났나요? 하고 묻는 화면" loading="lazy" decoding="async"></div><img class="art c" src="img/s_again.webp" width="900" height="383" alt="" loading="lazy" decoding="async"></div>
+  <div>
+    <span class="kicker" style="--k:#fff0c2;--kt:#8a5a00">다시 잠들기 방지</span>
+    <h2>다시 잠들면 또 깨워요</h2>
+    <p class="body">알람을 끈 뒤 정해 둔 시간이 지나면 일어났는지 다시 물어봐요. 대답이 없으면 알람이 또 울려요.</p>
+    <ul class="ticks"><li>끈 뒤에도 한 번 더 확인</li><li>대답이 없으면 다시 울림</li><li>일어난 날은 달력에 기록</li></ul>
+  </div>
+</div></section>
+<section class="row flip" id="video"><div class="wrap">
+  <div class="stage" style="--c:#d9edff"><div class="phone"><img src="img/ko-video.webp" width="660" height="960" alt="알람 영상을 고르는 화면: 자명종, 비상벨, 경찰차, 동물" loading="lazy" decoding="async"></div><img class="art l" src="img/s_play.webp" width="620" height="416" alt="" loading="lazy" decoding="async"></div>
+  <div>
+    <span class="kicker" style="--k:#d9edff;--kt:#0b5cad">영상 알람</span>
+    <h2>좋아하는 영상으로 눈 뜨기</h2>
+    <p class="body">소리 대신 영상으로 깰 수 있어요. 자명종, 비상벨 같은 시끄러운 영상부터 동물 영상까지 고르고, 내 휴대폰에 있는 영상도 쓸 수 있어요.</p>
+    <ul class="ticks"><li>시끄러운 영상과 동물 영상</li><li>내 영상 파일 추가</li></ul>
+  </div>
+</div></section>
+<section class="row" id="asmr"><div class="wrap">
+  <div class="stage" style="--c:#e2e6ff"><div class="phone"><img src="img/ko-asmr.webp" width="660" height="960" alt="잠들 때 듣는 ASMR 소리를 고르는 화면" loading="lazy" decoding="async"></div></div>
+  <div>
+    <span class="kicker" style="--k:#e2e6ff;--kt:#3b4bc2">수면 소리</span>
+    <h2>잠들 땐 ASMR로 코코낸내</h2>
+    <p class="body">빗소리, 모닥불, 숲속 새소리, 백색소음, 잔잔한 피아노를 들으며 잠들어요. 정한 시간이 지나면 저절로 꺼져요.</p>
+    <ul class="ticks"><li>비·물소리·불·자연·소음·음악</li><li>꺼지는 시간 예약</li><li>화면을 꺼도 계속 재생</li></ul>
+  </div>
+</div></section>
+<section class="row flip" id="check"><div class="wrap">
+  <div class="stage" style="--c:#d3f8e9"><div class="phone"><img src="img/ko-check.webp" width="660" height="960" alt="알람 점검 화면: 알람이 잘 울려요, 모든 항목 켜짐" loading="lazy" decoding="async"></div><img class="art r" src="img/s_ok.webp" width="620" height="350" alt="" loading="lazy" decoding="async"></div>
+  <div>
+    <span class="kicker" style="--k:#d3f8e9;--kt:#0a7a56">알람 점검</span>
+    <h2>안 울릴 걱정, 미리 점검</h2>
+    <p class="body">알림, 정확한 알람, 잠금화면 표시, 배터리 설정처럼 알람을 막을 수 있는 설정을 한 화면에서 확인해요. 꺼진 항목은 그 자리에서 켤 수 있어요.</p>
+    <ul class="ticks"><li>알람을 막는 설정을 한눈에</li><li>꺼진 항목은 바로 켜기</li></ul>
+  </div>
+</div></section>
+</div>
 
-<section class="section story" aria-labelledby="preview-title">
-  <div class="wrap">
-    <p class="pain">아침에 당황하지 않게</p>
-    <h2 id="preview-title">미리 보고 고르는 미션</h2>
-    <p class="lead">설정 화면에서 미션이 어떻게 진행되는지 미리 볼 수 있어요.</p>
-    <img src="../../assets/img/devils-alarm/05_pick_video.jpg" alt="" width="360" loading="lazy" style="max-width:100%;height:auto;border-radius:24px;margin-top:24px">
-  </div>
-</section>
+<section class="how" id="how"><div class="wrap">
+  <h2>이렇게 써요</h2>
+  <ol class="steps"><li><h3>시간을 맞춰요</h3><p>요일과 알람 이름을 정해요.</p></li><li><h3>미션을 골라요</h3><p>알람 하나에 5개까지. 고르기 전에 미리 해볼 수 있어요.</p></li><li><h3>울리면 미션을 끝내요</h3><p>미션을 끝내야 알람이 꺼져요.</p></li><li><h3>일어났다고 답해요</h3><p>답이 없으면 다시 울려요.</p></li></ol>
+</div></section>
 
-<section class="section section--mist story" aria-labelledby="sound-title">
-  <div class="wrap">
-    <p class="pain">소리도 영상도 내 맘대로</p>
-    <h2 id="sound-title">좋아하는 영상으로 눈 뜨기</h2>
-    <p class="lead">시끄러운 소리부터 부드러운 소리까지, 동물 영상 알람과 내 파일도 쓸 수 있어요.<br>잘 때는 빗소리, 모닥불 같은 수면 소리를 정한 시간에 꺼지게 틀어 둡니다.</p>
-    <img src="../../assets/img/devils-alarm/06_asmr.jpg" alt="" width="360" loading="lazy" style="max-width:100%;height:auto;border-radius:24px;margin-top:24px">
-  </div>
-</section>
+<section class="diff"><div class="wrap">
+  <h2>버튼으로 끄는 알람과 달라요</h2>
+  <div class="scroll"><table>
+    <thead><tr><th scope="col"></th><th scope="col">버튼으로 끄는 알람</th><th scope="col" class="us">악마의 알람</th></tr></thead>
+    <tbody><tr><th scope="row">끄는 방법</th><td class="them">버튼 한 번</td><td class="us">미션을 끝내야 꺼짐</td></tr><tr><th scope="row">끈 뒤</th><td class="them">그대로 끝</td><td class="us">일어났는지 다시 묻고, 답이 없으면 또 울림</td></tr><tr><th scope="row">울리기 전</th><td class="them">설정을 직접 확인</td><td class="us">알람 점검이 꺼진 설정을 알려 줌</td></tr></tbody>
+  </table></div>
+</div></section>
 
-<section class="section story" aria-labelledby="again-title">
-  <div class="wrap">
-    <p class="pain">끄고 다시 자는 것도 막아요</p>
-    <h2 id="again-title">다시 잠들면 또 깨워요</h2>
-    <p class="lead">알람을 끈 뒤 일어났는지 다시 묻고, 대답이 없으면 또 울려요.<br>일어난 날은 달력으로 볼 수 있습니다.</p>
-    <img src="../../assets/img/devils-alarm/07_check.jpg" alt="" width="360" loading="lazy" style="max-width:100%;height:auto;border-radius:24px;margin-top:24px">
-  </div>
-</section>
+<section class="faq" id="faq"><div class="wrap">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>악마의 알람은 무료인가요?</summary><p>네. 미션, 소리, 영상, 수면 소리, 기록까지 모든 기능을 무료로 쓸 수 있어요. 앱에는 광고가 나오고, 광고를 없애는 PRO만 선택해서 구매할 수 있어요.</p></details><details><summary>일반 알람 앱과 무엇이 다른가요?</summary><p>버튼 한 번으로 꺼지지 않아요. 수학 문제를 풀거나 스쿼트를 하는 것처럼 정해 둔 미션을 끝내야 알람이 꺼져요. 끈 뒤에도 일어났는지 다시 물어보고, 대답이 없으면 또 울려요.</p></details><details><summary>미션을 안 하면 정말 계속 울리나요?</summary><p>네. 미션을 끝내야 알람이 꺼져요. 알람 미루기는 알람마다 끄거나, 몇 분 뒤에 몇 번까지 미룰지 정할 수 있어요.</p></details><details><summary>미션 종류와 난이도를 바꿀 수 있나요?</summary><p>네. 알람 하나에 미션을 5개까지 고를 수 있고, 미션에 따라 난이도나 횟수를 정할 수 있어요. 고르기 전에 미리 해보기로 직접 해 볼 수 있어요.</p></details><details><summary>무음 모드에서도 울리나요?</summary><p>네. 휴대폰이 무음이어도 알람은 울려요. 다만 알람을 막는 설정이 있을 수 있으니 앱의 알람 점검에서 모두 켜짐인지 확인해 주세요.</p></details><details><summary>휴대폰이 꺼져 있어도 울리나요?</summary><p>아니요. 전원이 꺼져 있으면 울리지 않아요. 휴대폰을 다시 켜면 알람은 자동으로 다시 예약돼요.</p></details><details><summary>알람이 안 울렸어요. 어떻게 하나요?</summary><p>앱의 알람 점검을 열어 꺼진 항목을 켜 주세요. 휴대폰 설정에서 앱을 강제로 종료하면, 앱을 다시 열 때까지 울리지 않아요.</p></details><details><summary>카메라와 마이크를 꼭 허용해야 하나요?</summary><p>아니요. 카메라는 QR/바코드 찍기와 물건 찾기 미션에만, 마이크는 리듬 말하기 미션에만 써요. 허용하지 않아도 다른 미션을 쓸 수 있어요.</p></details><details><summary>내 정보가 어딘가로 전송되나요?</summary><p>알람, 기록, 추가한 파일은 휴대폰 안에만 저장돼요. 로그인도 없어요. 광고를 보여 주는 데 필요한 정보는 Google로 전송될 수 있고, 자세한 내용은 <a href="privacy/">개인정보 처리방침</a>에 있어요.</p></details><details><summary>어떤 휴대폰에서 쓸 수 있나요?</summary><p>Android 9 이상 휴대폰에서 쓸 수 있어요. 아이폰은 지원하지 않아요.</p></details><details><summary>언제 출시되나요?</summary><p>Google Play 출시를 준비하고 있어요. 출시되면 이 페이지에 다운로드 버튼이 생겨요.</p></details>
+</div></section>
 
-<section class="section" aria-label="이용 환경">
-  <div class="wrap">
-    <h2>이용 환경</h2>
-    <p class="lead">Android 9 이상에서 쓸 수 있어요. 로그인은 없고, 알람·기록·내 파일은 폰에만 저장돼요.<br>카메라·마이크 권한은 QR·물건 찾기·리듬 말하기 미션에만 선택적으로 사용해요.</p>
-  </div>
-</section>
-
-<section class="section section--mist" id="faq" aria-labelledby="faq-title">
-  <div class="wrap">
-    <h2 id="faq-title">자주 묻는 질문</h2>
-    <div class="faq">
-      <details><summary>악마의 알람은 무료로 사용할 수 있나요?</summary><p>네. 모든 기능을 무료로 쓸 수 있고, 광고를 없애는 PRO만 유료입니다.</p></details>
-      <details><summary>일반 알람 앱과 무엇이 다른가요?</summary><p>알람을 끄는 버튼이 없어요. 미션을 완료해야만 소리가 멈춰서, 끄고 다시 눕는 일이 없습니다.</p></details>
-      <details><summary>미션을 못 깨면 알람이 계속 울리나요?</summary><p>네, 미션을 완료할 때까지 알람이 계속 울려요.</p></details>
-      <details><summary>미션 난이도를 조절할 수 있나요?</summary><p>미션마다 설정에서 조절할 수 있어요.</p></details>
-      <details><summary>카메라 권한은 왜 필요한가요?</summary><p>QR/바코드 찍기와 물건 찾기 미션에 사용해요.</p></details>
-    </div>
-  </div>
-</section>
+<section class="end"><div class="wrap"><div class="card">
+  <img src="img/devil.webp" width="488" height="305" alt="" loading="lazy" decoding="async">
+  <div><p class="shout"><span>무! 조! 건!</span> <span>일! 어! 나!</span></p><div class="cta"><span class="pill">Google Play 출시 예정</span></div></div>
+</div></div></section>
 </main>
-
-<section class="closing on-blue" aria-labelledby="closing-title">
-  <div class="wrap">
-    <h2 id="closing-title">내일 아침은 다르게 일어나세요</h2>
-    <p>Google Play 출시 예정이에요.</p>
-  </div>
-</section>
-
-<footer class="site-foot">
-  <div class="wrap">
-    <div class="foot-grid">
-      <ul>
-        <li><strong>Minifinity</strong></li>
-        <li>대표 김수현</li>
-        <li>문의 <a href="mailto:minifinity.app@gmail.com">minifinity.app@gmail.com</a></li>
-      </ul>
-      <ul>
-        <li><a href="privacy/">개인정보 처리방침</a></li>
-      </ul>
-    </div>
-  </div>
-</footer>
+<footer class="foot"><div class="wrap">
+  <ul>
+    <li><strong><a href="https://minifinity-app.github.io/" aria-label="Minifinity 홈">Minifinity</a></strong></li>
+    <li>대표 김수현</li>
+    <li>문의 <a href="mailto:minifinity.app@gmail.com">minifinity.app@gmail.com</a></li>
+  </ul>
+  <ul><li><a href="privacy/">개인정보 처리방침</a></li></ul>
+  <p class="fine">Android와 Google Play는 Google LLC의 상표입니다.</p>
+</div></footer>
 </body>
 </html>
