@@ -1,3 +1,5 @@
+# Minifinity 사이트
+# 검색엔진과 AI 검색 로봇 모두 전체 수집을 허용해요.
 User-agent: *
 Allow: /
 

@@ -1,0 +1,82 @@
+/* 사용 가이드 페이지 전용 스타일. 소개 페이지의 site.css와 이름이 겹치지 않도록 모두 g- 로 시작해요. */
+:root {
+  --blue: #3182f6; --blue-deep: #1b64da; --ink: #191f28; --slate: #4e5968; --fog: #8b95a1;
+  --line: #e5e8eb; --mist: #f2f4f6; --tint: #e8f3ff; --white: #fff;
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --gutter: 24px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--white); line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--blue-deep); }
+a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+h1, h2, p, ul, ol, dl, dd { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+
+.g-wrap { width: min(100% - var(--gutter) * 2, 820px); margin-inline: auto; }
+.g-skip { position: absolute; left: -9999px; }
+.g-skip:focus { left: 12px; top: 12px; background: var(--white); padding: 8px 12px; border-radius: 8px; z-index: 10; }
+
+/* 머리 */
+.g-band { background: var(--blue); color: var(--white); }
+.g-head { display: flex; align-items: center; gap: 20px; padding-block: 14px; width: min(100% - var(--gutter) * 2, 1120px); }
+.g-brand { display: flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; font-weight: 800; letter-spacing: -0.02em; }
+.g-brand img { border-radius: 9px; }
+.g-nav { display: flex; gap: 22px; margin-left: auto; }
+.g-nav a { color: var(--white); text-decoration: none; font-weight: 600; opacity: 0.92; }
+.g-nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 5px; }
+.g-cta { background: var(--white); color: var(--blue-deep); text-decoration: none; font-weight: 800; padding: 9px 16px; border-radius: 999px; white-space: nowrap; }
+
+/* 본문 */
+.g-main { padding-block: 36px 72px; }
+.g-crumbs { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; color: var(--fog); }
+.g-crumbs a { color: var(--slate); text-decoration: none; }
+.g-crumbs a:hover { text-decoration: underline; }
+h1 { margin-top: 18px; font-size: clamp(28px, 4.4vw, 42px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.28; }
+.g-answer { margin-top: 22px; padding: 22px 24px; background: var(--tint); border-radius: 20px; font-size: 19px; line-height: 1.75; }
+h2 { margin-top: 56px; font-size: clamp(21px, 2.6vw, 26px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.4; scroll-margin-top: 16px; }
+article p { margin-top: 14px; font-size: 17px; color: var(--slate); }
+article p.g-answer { color: var(--ink); }
+
+.g-steps { margin-top: 18px; counter-reset: step; display: grid; gap: 12px; }
+.g-steps li { counter-increment: step; position: relative; padding: 18px 20px 18px 64px; background: var(--mist); border-radius: 18px; font-size: 17px; }
+.g-steps li::before { content: counter(step); position: absolute; left: 20px; top: 16px; width: 30px; height: 30px; border-radius: 50%; background: var(--blue); color: var(--white); font-weight: 800; display: grid; place-items: center; }
+.g-steps b { font-weight: 700; }
+
+.g-rows { margin-top: 18px; border-top: 2px solid var(--ink); }
+.g-rows > div { display: grid; grid-template-columns: 11em minmax(0, 1fr); gap: 20px; padding: 17px 0; border-bottom: 1px solid var(--line); }
+.g-rows dt { font-weight: 700; }
+.g-rows dd { color: var(--slate); }
+
+.g-path { display: inline-block; padding: 3px 10px; background: var(--mist); border: 1px solid var(--line); border-radius: 8px; font-size: 15px; font-weight: 600; color: var(--ink); line-height: 1.6; }
+
+.g-cards { margin-top: 18px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.g-cards a { display: block; height: 100%; padding: 18px 20px; border: 1px solid var(--line); border-radius: 18px; text-decoration: none; color: var(--ink); }
+.g-cards a:hover { border-color: var(--blue); background: var(--tint); }
+.g-cards b { display: block; font-weight: 800; letter-spacing: -0.02em; }
+.g-cards span { display: block; margin-top: 6px; font-size: 15px; color: var(--slate); }
+.g-cards--hub { margin-top: 30px; }
+
+.g-download { margin-top: 64px; padding: 28px; background: var(--blue); color: var(--white); border-radius: 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.g-download p { font-size: 16px; opacity: 0.94; }
+.g-download .g-download-title { font-size: 21px; font-weight: 800; letter-spacing: -0.03em; opacity: 1; margin-bottom: 6px; }
+.g-badge { flex: none; }
+
+/* 바닥 */
+.g-foot { background: var(--mist); padding-block: 36px; font-size: 15px; color: var(--slate); }
+.g-foot ul { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.g-foot a { color: var(--slate); }
+.g-fine { margin-top: 14px; font-size: 13px; color: var(--fog); }
+
+@media (max-width: 720px) {
+  :root { --gutter: 20px; }
+  .g-nav { display: none; }
+  .g-cta { margin-left: auto; }
+  .g-brand span { font-size: 15px; }
+  .g-answer { font-size: 17px; padding: 18px 20px; }
+  .g-rows > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .g-cards { grid-template-columns: minmax(0, 1fr); }
+  .g-download { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

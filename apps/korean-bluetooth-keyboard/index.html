@@ -4,15 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>한글 블루투스 키보드·마우스 | 휴대폰을 한글 되는 블루투스 키보드로</title>
-<meta name="description" content="휴대폰 키보드로 컴퓨터·태블릿·TV에 한글을 실시간 입력하고, 터치패드·에어 마우스로 조작하세요. 연결할 기기에는 따로 설치할 게 없는 Android 앱이에요.">
+<meta name="description" content="휴대폰을 블루투스 키보드·마우스로 쓰는 Android 앱이에요. 평소 쓰던 휴대폰 키보드로 컴퓨터·태블릿·TV에 한글을 실시간 입력하고, 터치패드·에어 마우스로 조작해요. 연결할 기기에는 따로 설치할 게 없어요.">
 <link rel="canonical" href="https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/">
+<!-- seo-extra:start -->
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta property="og:image:alt" content="한글이 지원되는 진짜 블루투스 키보드">
+<meta name="twitter:title" content="한글 블루투스 키보드·마우스">
+<meta name="twitter:description" content="한글이 지원되는 진짜 블루투스 키보드. 휴대폰 키보드로 한글을 실시간 입력하고, 터치패드·에어 마우스로 연결된 기기를 조작하세요.">
+<meta name="twitter:image" content="https://minifinity-app.github.io/assets/img/og.png?v=1af6a661">
+<!-- Google Search Console 확인 코드 자리: --google 옵션으로 넣어요 -->
+<!-- 네이버 서치어드바이저 확인 코드 자리: --naver 옵션으로 넣어요 -->
+<!-- seo-extra:end -->
 <meta name="theme-color" content="#3182f6">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="Minifinity">
 <meta property="og:title" content="한글 블루투스 키보드·마우스">
 <meta property="og:description" content="한글이 지원되는 진짜 블루투스 키보드. 휴대폰 키보드로 한글을 실시간 입력하고, 터치패드·에어 마우스로 연결된 기기를 조작하세요.">
-<meta property="og:url" content="https://minifinity-app.github.io/">
+<meta property="og:url" content="https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/">
 <meta property="og:image" content="https://minifinity-app.github.io/assets/img/og.png?v=1af6a661">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,19 +36,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://minifinity-app.github.io/#website",
+      "url": "https://minifinity-app.github.io/",
+      "name": "Minifinity",
+      "inLanguage": "ko",
+      "publisher": {
+        "@id": "https://minifinity-app.github.io/#org"
+      }
+    },
+    {
       "@type": "Organization",
       "@id": "https://minifinity-app.github.io/#org",
       "name": "Minifinity",
       "url": "https://minifinity-app.github.io/",
       "email": "minifinity.app@gmail.com",
-      "logo": "https://minifinity-app.github.io/assets/img/icon-512.png"
+      "logo": "https://minifinity-app.github.io/assets/img/bee.png"
     },
     {
       "@type": "MobileApplication",
-      "@id": "https://minifinity-app.github.io/#app",
+      "@id": "https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/#app",
       "name": "한글 블루투스 키보드·마우스",
       "description": "휴대폰을 블루투스 키보드와 마우스로 연결해, 평소 쓰던 휴대폰 키보드로 컴퓨터·태블릿·TV에 한글을 실시간 입력하고 터치패드·에어 마우스로 조작하는 Android 앱.",
-      "url": "https://minifinity-app.github.io/",
+      "url": "https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/",
       "operatingSystem": "Android 9 이상",
       "applicationCategory": "UtilitiesApplication",
       "inLanguage": "ko",
@@ -50,7 +69,9 @@
         "터치패드: 포인터 이동, 클릭, 오른쪽 클릭, 가로·세로 스크롤",
         "에어 마우스: 휴대폰을 움직여 포인터 조작",
         "콘텐츠를 넘기는 스와이프 설정",
-        "연결된 기기에 맞추는 키보드 입력 보정, 기기별 설정 저장"
+        "연결된 기기에 맞추는 키보드 입력 보정, 기기별 설정 저장",
+        "휴대폰 키보드 앱의 음성 입력으로 말해서 입력",
+        "연결할 기기에는 따로 설치하는 앱 없음"
       ],
       "offers": {
         "@type": "Offer",
@@ -58,7 +79,36 @@
         "priceCurrency": "KRW",
         "description": "무료 다운로드. 첫 실행부터 3일 무료 체험 후 프로 버전을 한 번 구매해 평생 이용."
       },
-      "author": { "@id": "https://minifinity-app.github.io/#org" }
+      "author": {
+        "@id": "https://minifinity-app.github.io/#org"
+      },
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.monontiq.koreanbluetoothkeyboard",
+      "publisher": {
+        "@id": "https://minifinity-app.github.io/#org"
+      },
+      "softwareRequirements": "일반 블루투스 HID Device 기능을 제공하는 Android 9 이상 휴대폰",
+      "availableOnDevice": "Android 휴대폰",
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "name": "사용 가이드",
+        "url": "https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/guide/"
+      },
+      "video": {
+        "@id": "https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/#reel"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/#reel",
+      "name": "한글 블루투스 키보드·마우스 소개 영상",
+      "description": "휴대폰 키보드로 태블릿에 한글을 실시간 입력하고, 터치패드·에어 마우스와 스와이프로 조작하는 모습을 보여 주는 소개 영상.",
+      "thumbnailUrl": "https://minifinity-app.github.io/assets/video/reel-poster.jpg",
+      "contentUrl": "https://minifinity-app.github.io/assets/video/reel.mp4",
+      "uploadDate": "2026-11-16",
+      "inLanguage": "ko",
+      "publisher": {
+        "@id": "https://minifinity-app.github.io/#org"
+      }
     }
   ]
 }
@@ -200,7 +250,7 @@
 <section class="hero on-blue" aria-labelledby="hero-title">
   <div class="wrap hero-grid">
     <div class="hero-video">
-      <video autoplay muted loop playsinline preload="auto" tabindex="0" poster="assets/video/reel-poster.jpg" width="720" height="1280" aria-label="앱 소개 영상">
+      <video autoplay muted loop playsinline preload="auto" tabindex="0" poster="../../assets/video/reel-poster.jpg" width="720" height="1280" aria-label="앱 소개 영상">
         <source src="../../assets/video/reel.mp4" type="video/mp4">
       </video>
       <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
@@ -457,6 +507,20 @@
     </div>
   </div>
 </section>
+<!-- seo-summary:start -->
+<section class="section" id="guide" aria-labelledby="guide-title">
+  <div class="wrap">
+    <h2 id="guide-title">한글 블루투스 키보드·마우스는 어떤 앱인가요?</h2>
+    <p class="lead" style="max-width:38em">한글 블루투스 키보드·마우스는 Android 휴대폰을 블루투스 키보드와 마우스로 연결해, 평소 쓰던 휴대폰 키보드로 컴퓨터·태블릿·TV에 한글을 실시간 입력하고 터치패드·에어 마우스로 조작하는 앱이에요. 연결할 기기에는 따로 설치할 게 없어요.</p>
+    <ul style="margin-top:28px;display:grid;gap:12px">
+      <li><a class="text-link" href="guide/phone-bluetooth-keyboard/">휴대폰을 블루투스 키보드·마우스로 쓰는 법</a></li>
+      <li><a class="text-link" href="guide/hangul-input/">한글 입력·한/영 전환이 안 될 때</a></li>
+      <li><a class="text-link" href="guide/shorts-reels-swipe/">쇼츠·릴스를 휴대폰으로 넘기는 법</a></li>
+      <li><a class="text-link" href="guide/devices/">기기별 연결 안내</a></li>
+    </ul>
+  </div>
+</section>
+<!-- seo-summary:end -->
 </main>
 
 <section class="closing on-blue" aria-labelledby="closing-title">
