@@ -1,10 +1,11 @@
 # Minifinity
 
-> Minifinity는 '작은 앱 하나로, 무한히 편해지는 일상'을 목표로 Android 앱을 만드는 곳입니다. 사이트: https://minifinity-app.github.io/
+> Minifinity(mini + infinity)는 '작은 앱 하나로, 무한히 편해지는 일상'을 목표로 Android 앱을 만드는 곳입니다. 로고는 무한대(∞) 모양 날개를 단 꿀벌입니다. 사이트: https://minifinity-app.github.io/
 
 ## 앱
 
-- [한글 블루투스 키보드·마우스](https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/): Android 휴대폰을 컴퓨터·태블릿·TV의 블루투스 키보드·마우스로 쓰는 앱. Google Play에서 받습니다.
+- [한글 블루투스 키보드·마우스](https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/): Android 휴대폰을 컴퓨터·태블릿의 블루투스 키보드·마우스로 쓰는 앱. Google Play에서 받습니다.
+- [악마의 알람 (Devil's Alarm)](https://minifinity-app.github.io/apps/devils-alarm/): 미션을 끝내야 꺼지는 Android 알람 앱. Google Play 출시를 준비하고 있습니다. 영어 페이지: https://minifinity-app.github.io/apps/devils-alarm/en/
 
 ## 채널
 
@@ -15,7 +16,7 @@
 
 ## 한글 블루투스 키보드·마우스
 
-> Android 휴대폰을 블루투스 키보드와 마우스로 연결해, 평소 쓰던 휴대폰 키보드로 컴퓨터·태블릿·TV에 한글을 실시간 입력하고 터치패드·에어 마우스로 조작하는 앱입니다. 연결할 기기에는 따로 설치하는 앱이 없습니다. 만든 곳은 Minifinity입니다.
+> Android 휴대폰을 블루투스 키보드와 마우스로 연결해, 평소 쓰던 휴대폰 키보드로 컴퓨터·태블릿에 한글을 실시간 입력하고 터치패드·에어 마우스로 조작하는 앱입니다. 연결할 기기에는 따로 설치하는 앱이 없습니다. 만든 곳은 Minifinity입니다.
 
 - 앱 이름: 한글 블루투스 키보드·마우스
 - 만든 곳: Minifinity
@@ -30,7 +31,7 @@
 - [휴대폰을 블루투스 키보드·마우스로 쓰는 법](https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/guide/phone-bluetooth-keyboard/): 준비할 것과 연결 순서 3단계
 - [한글 입력·한/영 전환이 안 될 때](https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/guide/hangul-input/): 기기별 한국어 입력기 추가 경로와 키보드 입력 보정
 - [쇼츠·릴스를 휴대폰으로 넘기는 법](https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/guide/shorts-reels-swipe/): 스와이프 설정 경로
-- [기기별 연결 안내](https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/guide/devices/): Windows, 맥, 아이패드, 아이폰, Android 태블릿·TV
+- [기기별 연결 안내](https://minifinity-app.github.io/apps/korean-bluetooth-keyboard/guide/devices/): Windows, 맥, 아이패드, 아이폰, Android 태블릿
 - [Google Play](https://play.google.com/store/apps/details?id=com.monontiq.koreanbluetoothkeyboard): 설치, 가격과 할인 확인
 - [개인정보 처리방침](https://minifinity-app.github.io/bluetooth-hid-privacy-policy/)
 
@@ -52,7 +53,7 @@
 ### 이용 환경
 
 - 앱을 실행하는 휴대폰: Android 9 이상이며 시스템이 일반 블루투스 HID Device 기능을 제공해야 합니다. Android 버전만으로 지원이 보장되지는 않습니다. 앱을 처음 켜면 이 휴대폰에서 쓸 수 있는지 확인해서 알려 줍니다.
-- 연결할 기기: 일반 블루투스 키보드·마우스를 받을 수 있는 컴퓨터·태블릿·TV. 연결할 기기에 따로 설치하는 앱은 없습니다.
+- 연결할 기기: 일반 블루투스 키보드·마우스를 받을 수 있는 컴퓨터·태블릿. 연결할 기기에 따로 설치하는 앱은 없습니다.
 - 저전력 블루투스(HOGP) 연결은 지원하지 않습니다.
 - 한글 입력에는 연결된 기기에 한국어 입력기가 필요합니다.
 - 아이폰에서 마우스를 쓰려면 아이폰의 AssistiveTouch를 켜야 합니다.
@@ -67,13 +68,49 @@
 
 ### 자주 묻는 질문
 
-- 연결할 기기에도 앱을 설치해야 하나요? 아니요. 휴대폰이 일반 블루투스 키보드·마우스로 연결되기 때문에, 연결할 컴퓨터·태블릿·TV에는 따로 설치할 게 없습니다.
+- 연결할 기기에도 앱을 설치해야 하나요? 아니요. 휴대폰이 일반 블루투스 키보드·마우스로 연결되기 때문에, 연결할 컴퓨터·태블릿에는 따로 설치할 게 없습니다.
 - 어떤 휴대폰에서 쓸 수 있나요? Android 9 이상이고, 시스템이 일반 블루투스 HID Device 기능을 제공하는 휴대폰에서 쓸 수 있습니다.
 - 한/영 전환이 안 돼요. 연결된 기기에 한국어 입력기를 추가하고, 앱 설정 › 키보드 (연결된 기기) › 다시 보정하기 에서 '한/영 전환 키 찾기'를 다시 합니다.
 - YouTube Shorts가 안 넘어가요. 넘기는 방식을 '스와이프'로 바꿉니다. 앱 설정 › 마우스 › 마우스 종류 › 터치패드 › 두 손가락 제스처 › 스와이프, 또는 앱 설정 › 상하 화살표 버튼 › 스와이프.
 - 아이폰에서 마우스가 안 돼요. 아이폰 설정 › 손쉬운 사용 › 터치 › AssistiveTouch 를 켭니다.
 - 입력한 내용이 서버로 전송되나요? 입력 내용은 블루투스로 선택한 기기에 전달합니다. 앱이 입력 글자나 블루투스 기기 이름·주소를 운영자 서버나 통계 이벤트로 자동 전송하지 않습니다. 광고·이용 통계·오류 보고와 의견 보내기의 정보 처리는 개인정보 처리방침에서 확인할 수 있습니다.
 
-### 문의
+## 악마의 알람 (Devil's Alarm)
+
+> 미션을 끝내야 꺼지는 Android 알람 앱입니다. 수학 문제 풀기, 스쿼트, 걷기, QR 찍기 같은 13가지 미션으로 알람을 끄고 다시 잠드는 일을 막습니다. 휴대폰이 무음이어도 울리고, 알람을 끈 뒤에도 일어났는지 다시 확인합니다. 만든 곳은 Minifinity입니다.
+
+- 앱 이름: 악마의 알람 (영어 이름 Devil's Alarm)
+- 만든 곳: Minifinity
+- 실행 환경: Android 9 이상 휴대폰. 아이폰은 지원하지 않습니다.
+- 출시: Google Play 출시를 준비하고 있습니다. 출시되면 소개 페이지에 다운로드 버튼이 생깁니다.
+- 가격: 모든 기능 무료, 광고 포함. 광고를 없애는 PRO는 선택해서 구매합니다.
+- 언어: 한국어, 영어
+- 계정: 로그인 없음. 알람·기록·추가한 파일은 휴대폰 안에만 저장합니다.
+
+### 안내 페이지
+
+- [소개 페이지](https://minifinity-app.github.io/apps/devils-alarm/): 미션, 기능, 사용 순서, 자주 묻는 질문 11개
+- [English page](https://minifinity-app.github.io/apps/devils-alarm/en/)
+- [개인정보 처리방침](https://minifinity-app.github.io/apps/devils-alarm/privacy/): 한국어와 영어
+
+### 기능
+
+- 기상 미션 13가지: 수학, 기억력, 퍼즐, 상식 퀴즈, 따라 쓰기, 빨리 누르기, 리듬 말하기, 걷기, 흔들기, 스쿼트, 푸시업, QR/바코드 찍기, 물건 찾기. 알람 하나에 미션을 5개까지 고르고, 미션에 따라 난이도나 횟수를 정합니다.
+- 무음·진동 모드에서도 울림. 볼륨이 서서히 커지게 설정할 수 있고, 내 음악 파일도 알람 소리로 씁니다.
+- 다시 잠들기 방지: 알람을 끈 뒤 정해 둔 시간이 지나면 일어났는지 다시 묻고, 대답이 없으면 또 울립니다. 일어난 날은 달력에 기록합니다.
+- 영상 알람: 소리 대신 영상으로 깹니다. 내 휴대폰의 영상 파일도 쓸 수 있습니다.
+- 수면 소리: 빗소리, 모닥불, 숲속 새소리, 백색소음, 잔잔한 피아노. 꺼지는 시간을 예약합니다.
+- 알람 점검: 알림, 정확한 알람, 잠금화면 표시, 배터리 설정처럼 알람을 막을 수 있는 설정을 한 화면에서 확인하고 바로 켭니다.
+
+### 자주 묻는 질문
+
+- 무료인가요? 네. 모든 기능을 무료로 쓸 수 있고, 앱에는 광고가 나옵니다. 광고를 없애는 PRO만 선택해서 구매합니다.
+- 일반 알람 앱과 무엇이 다른가요? 버튼 한 번으로 꺼지지 않습니다. 정해 둔 미션을 끝내야 꺼지고, 끈 뒤에도 일어났는지 다시 물어봅니다.
+- 무음 모드에서도 울리나요? 네. 다만 알람을 막는 설정이 있을 수 있으니 앱의 알람 점검에서 확인합니다.
+- 휴대폰이 꺼져 있어도 울리나요? 아니요. 휴대폰을 다시 켜면 알람은 자동으로 다시 예약됩니다.
+- 카메라와 마이크를 꼭 허용해야 하나요? 아니요. 카메라는 QR/바코드 찍기와 물건 찾기 미션에만, 마이크는 리듬 말하기 미션에만 씁니다.
+- 내 정보가 전송되나요? 알람, 기록, 추가한 파일은 휴대폰 안에만 저장합니다. 광고를 보여 주는 데 필요한 정보는 Google로 전송될 수 있습니다.
+
+## 문의
 
 minifinity.app@gmail.com

@@ -92,3 +92,4 @@ header .tagline{font-size:clamp(14px,1.4vw,18px);color:#776e65;font-weight:500;m
 .social svg{width:20px;height:20px;position:static}
 .footlinks{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .footlinks a+a{border-left:1px solid #ddd5c9;padding-left:14px}
+@media(max-width:760px){.footlinks{flex-direction:column;align-items:flex-start;gap:6px}.footlinks a+a{border-left:0;padding-left:0}}
