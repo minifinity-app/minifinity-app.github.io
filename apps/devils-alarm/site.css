@@ -73,7 +73,10 @@ h2{font-size:clamp(32px,4.5vw,52px);line-height:1.18;font-weight:900;letter-spac
 .stage .art.l{left:14px}.stage .art.r{right:14px}.stage .art.c{left:27%}.stage .art.w{width:56%}
 .missions{background:#f3f0ff}
 .missions .stage{background:#dcd5ff}
-.groups{margin-top:28px;display:grid;gap:18px}
+.missions .stage{padding:40px 24px;scroll-margin-top:84px}
+.missions .phone{width:min(300px,82%);aspect-ratio:600/1067;border-bottom:9px solid var(--ink);border-radius:42px}
+.hint{margin-top:26px;font-size:15px;font-weight:700;color:var(--sub)}
+.groups{margin-top:12px;display:grid;gap:18px}
 .groups h3{font-size:15px;font-weight:800;color:#5b47d6;margin-bottom:8px}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
 .tags button{font:inherit;font-weight:700;font-size:16px;color:var(--ink);background:#fff;border:0;padding:9px 16px;border-radius:999px;box-shadow:0 1px 0 rgba(91,71,214,.14);cursor:pointer;transition:background .15s,color .15s}
@@ -81,6 +84,21 @@ h2{font-size:clamp(32px,4.5vw,52px);line-height:1.18;font-weight:900;letter-spac
 .tags button[aria-pressed=true]{background:#5b47d6;color:#fff;box-shadow:0 4px 12px -4px rgba(91,71,214,.6)}
 .tags button:focus-visible{outline:3px solid #5b47d6;outline-offset:2px}
 .groups .pop h3{color:var(--red)}
+@media(max-width:760px){
+  #missions .wrap{gap:0}
+  .missions .mtext{display:contents}
+  .missions .mtext>.kicker{justify-self:start}
+  .missions .mtext>.body{margin-bottom:24px}
+  .missions .stage{order:1;padding:22px 16px}
+  .missions .phone{width:184px;border-width:7px;border-radius:32px}
+  .missions .hint{order:2;margin-top:18px;text-align:center}
+  .missions .groups{order:3;margin-top:10px;gap:8px}
+  .groups>div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;align-items:center}
+  .groups h3{margin:0;font-size:13px;line-height:1.3}
+  .tags{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:6px 28px 6px 3px;margin:-6px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6px,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,transparent,#000 6px,#000 calc(100% - 30px),transparent)}
+  .tags::-webkit-scrollbar{display:none}
+  .tags button{white-space:nowrap;font-size:15px;padding:8px 14px}
+}
 .ticks{margin-top:22px;display:grid;gap:10px}
 .ticks li{position:relative;padding-left:30px;font-size:17px;font-weight:600}
 .ticks li::before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border-radius:50%;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.4l3 3 6-6.6' fill='none' stroke='%2305271b' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
