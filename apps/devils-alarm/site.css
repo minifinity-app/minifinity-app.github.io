@@ -75,6 +75,14 @@ h2{font-size:clamp(32px,4.5vw,52px);line-height:1.18;font-weight:900;letter-spac
 .missions .stage{background:#dcd5ff}
 .missions .stage{padding:40px 24px;scroll-margin-top:84px}
 .missions .phone{width:min(300px,82%);aspect-ratio:600/1067;border-bottom:9px solid var(--ink);border-radius:42px}
+.missions .phone{position:relative;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.slides{display:flex;height:100%}
+.slides img{flex:0 0 100%;pointer-events:none;-webkit-user-drag:none}
+.sl-btn{position:absolute;top:50%;z-index:2;width:52px;height:52px;margin-top:-26px;display:grid;place-items:center;border:0;border-radius:50%;background:#fff;color:#4a37c4;box-shadow:0 6px 16px -6px rgba(74,55,196,.55);cursor:pointer;transition:transform .15s,background .15s}
+.sl-btn:hover{background:#ece8ff}.sl-btn:active{transform:scale(.92)}
+.sl-btn:focus-visible{outline:3px solid #5b47d6;outline-offset:2px}
+.sl-btn.prev{left:18px}.sl-btn.next{right:18px}
+.more-btn{display:none}
 .hint{margin-top:26px;font-size:15px;font-weight:700;color:var(--sub)}
 .groups{margin-top:12px;display:grid;gap:18px}
 .groups h3{font-size:15px;font-weight:800;color:#5b47d6;margin-bottom:8px}
@@ -98,6 +106,11 @@ h2{font-size:clamp(32px,4.5vw,52px);line-height:1.18;font-weight:900;letter-spac
   .tags{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:6px 28px 6px 3px;margin:-6px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6px,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,transparent,#000 6px,#000 calc(100% - 30px),transparent)}
   .tags::-webkit-scrollbar{display:none}
   .tags button{white-space:nowrap;font-size:15px;padding:8px 14px}
+  .groups>div{position:relative}
+  .groups>div.sw-more .more-btn{display:grid;place-items:center;position:absolute;right:-4px;top:50%;margin-top:-17px;width:34px;height:34px;padding:0;border:0;border-radius:50%;background:#5b47d6;color:#fff;box-shadow:0 4px 12px -3px rgba(74,55,196,.6);cursor:pointer;transition:opacity .2s;animation:nudge 1.6s ease-in-out 3}
+  .groups>div.sw-more.sw-end .more-btn{opacity:0;pointer-events:none}
+  .tags{padding-right:44px}
+  .sl-btn{width:44px;height:44px;margin-top:-22px}.sl-btn.prev{left:12px}.sl-btn.next{right:12px}
 }
 .ticks{margin-top:22px;display:grid;gap:10px}
 .ticks li{position:relative;padding-left:30px;font-size:17px;font-weight:600}
@@ -105,7 +118,7 @@ h2{font-size:clamp(32px,4.5vw,52px);line-height:1.18;font-weight:900;letter-spac
 
 /* 쓰는 법 */
 .how{background:var(--soft)}
-.how h2,.diff h2,.faq h2{text-align:center}
+.how h2,.faq h2{text-align:center}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px;counter-reset:s}
 .steps li{background:#fff;border-radius:28px;padding:26px 24px 28px;counter-increment:s}
 .steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--mint);color:var(--on);font-weight:900;font-size:19px;margin-bottom:16px}
@@ -113,7 +126,6 @@ h2{font-size:clamp(32px,4.5vw,52px);line-height:1.18;font-weight:900;letter-spac
 .steps p{margin-top:6px;color:var(--sub);font-size:16px}
 
 /* 다른 점 */
-.diff .scroll{margin-top:40px;overflow-x:auto}
 table{width:100%;min-width:560px;border-collapse:separate;border-spacing:0;font-size:17px}
 th,td{padding:18px 22px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 thead th{font-size:15px;color:var(--mut);font-weight:700}
@@ -202,7 +214,8 @@ details a{color:#0a7a56;font-weight:700}
   .cta .pill{font-size:16px;padding:14px 22px}
   summary{padding:18px 18px;font-size:17px}details p{padding:0 18px 20px;font-size:16px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-devil,.pro-devil{animation:none}}
+@keyframes nudge{0%,60%,100%{transform:none}30%{transform:translateX(4px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.more-btn{animation:none!important}.hero-devil,.pro-devil{animation:none}}
 html[lang=en] .shout{font-size:clamp(44px,6.6vw,84px)}html[lang=en] .shout span{white-space:nowrap}
 html[lang=en] .end .shout{font-size:clamp(36px,5vw,60px)}
 @media(max-width:420px){.facts dd{font-size:18px}}
