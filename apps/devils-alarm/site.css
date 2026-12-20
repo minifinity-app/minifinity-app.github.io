@@ -98,7 +98,7 @@ h2{font-size:clamp(32px,4.5vw,52px);line-height:1.18;font-weight:900;letter-spac
   .missions .mtext>.kicker{justify-self:start}
   .missions .mtext>.body{margin-bottom:24px}
   .missions .stage{order:1;padding:22px 16px}
-  .missions .phone{width:184px;border-width:7px;border-radius:32px}
+  .missions .phone{width:min(184px,calc(100% - 100px));border-width:7px;border-radius:32px}
   .missions .hint{order:2;margin-top:18px;text-align:center}
   .missions .groups{order:3;margin-top:10px;gap:8px}
   .groups>div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;align-items:center}
@@ -110,7 +110,7 @@ h2{font-size:clamp(32px,4.5vw,52px);line-height:1.18;font-weight:900;letter-spac
   .groups>div.sw-more .more-btn{display:grid;place-items:center;position:absolute;right:-4px;top:50%;margin-top:-17px;width:34px;height:34px;padding:0;border:0;border-radius:50%;background:#5b47d6;color:#fff;box-shadow:0 4px 12px -3px rgba(74,55,196,.6);cursor:pointer;transition:opacity .2s;animation:nudge 1.6s ease-in-out 3}
   .groups>div.sw-more.sw-end .more-btn{opacity:0;pointer-events:none}
   .tags{padding-right:44px}
-  .sl-btn{width:44px;height:44px;margin-top:-22px}.sl-btn.prev{left:12px}.sl-btn.next{right:12px}
+  .sl-btn{width:40px;height:40px;margin-top:-20px}.sl-btn.prev{left:4px}.sl-btn.next{right:4px}
 }
 .ticks{margin-top:22px;display:grid;gap:10px}
 .ticks li{position:relative;padding-left:30px;font-size:17px;font-weight:600}
