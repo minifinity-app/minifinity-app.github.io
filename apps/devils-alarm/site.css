@@ -116,14 +116,7 @@ h2{font-size:clamp(32px,4.5vw,52px);line-height:1.18;font-weight:900;letter-spac
 .ticks li{position:relative;padding-left:30px;font-size:17px;font-weight:600}
 .ticks li::before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border-radius:50%;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.4l3 3 6-6.6' fill='none' stroke='%2305271b' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
 
-/* 쓰는 법 */
-.how{background:var(--soft)}
-.how h2,.faq h2{text-align:center}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px;counter-reset:s}
-.steps li{background:#fff;border-radius:28px;padding:26px 24px 28px;counter-increment:s}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--mint);color:var(--on);font-weight:900;font-size:19px;margin-bottom:16px}
-.steps h3{font-size:20px;font-weight:800;letter-spacing:-.02em}
-.steps p{margin-top:6px;color:var(--sub);font-size:16px}
+.faq h2{text-align:center}
 
 /* 다른 점 */
 table{width:100%;min-width:560px;border-collapse:separate;border-spacing:0;font-size:17px}
@@ -192,7 +185,7 @@ details a{color:#0a7a56;font-weight:700}
 
 @media(max-width:900px){
   .nav{display:none}.lang{margin-left:auto}
-  .facts,.steps{grid-template-columns:repeat(2,1fr)}
+  .facts{grid-template-columns:repeat(2,1fr)}
   .row .wrap{gap:40px}
 }
 @media(max-width:760px){
@@ -214,7 +207,6 @@ details a{color:#0a7a56;font-weight:700}
   .wrap{width:calc(100% - 32px)}
   .head .wrap{gap:10px}.brand{font-size:16px;gap:8px}.head .pill{padding:8px 12px;font-size:13px}.lang{padding:6px 10px;font-size:13px}
   .facts{gap:10px}.facts div{padding:16px 16px}.facts dd{font-size:19px}
-  .steps{grid-template-columns:1fr}
   .cta .pill{font-size:16px;padding:14px 22px}
   summary{padding:18px 18px;font-size:17px}details p{padding:0 18px 20px;font-size:16px}
 }
