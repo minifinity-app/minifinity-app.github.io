@@ -34,8 +34,7 @@ h1{font-weight:900}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:30px}
 .cta .pill{font-size:17px;padding:15px 26px}
 .pill svg{flex:none}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips li{background:rgba(255,255,255,.6);color:var(--on);font-weight:700;font-size:15px;padding:8px 14px;border-radius:999px}
+.cta .spec{flex-basis:100%;margin:0;font-size:14px;font-weight:600;color:var(--on);opacity:.62}
 .hero-stage{position:relative;padding-top:36px}
 .hero-devil{position:relative;z-index:2;width:min(330px,74%);margin:0 auto -34px;animation:bob 3.2s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-10px)}}
@@ -142,7 +141,7 @@ details a{color:#0a7a56;font-weight:700}
   section{padding-block:72px}
   .hero .wrap,.row .wrap{grid-template-columns:1fr}
   .hero-text{padding-block:44px 8px;text-align:center}
-  .lead{margin-inline:auto}.cta,.chips{justify-content:center}
+  .lead{margin-inline:auto}.cta{justify-content:center}
   .hero-stage{padding-top:20px}
   .row .wrap>div:not(.stage){order:-1}
   .row.flip .stage{order:0}
