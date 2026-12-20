@@ -262,8 +262,8 @@
     <span class="kicker" style="--k:#dcd5ff;--kt:#4a37c4">기상 미션</span>
     <h2>미션을 안 하면 계속 울려요</h2>
     <p class="body">알람을 끄는 방법은 하나, 미션을 끝내는 거예요. 알람마다 미션을 골라 두면 아침에 그 미션이 그대로 나와요.</p>
-    <p class="hint">미션을 누르면 화면이 바뀌어요</p>
-    <div class="groups" data-shot="img/m/ko-" data-alt=" 미션 화면" data-prev="이전 미션" data-next="다음 미션"><div class="pop"><h3>인기 미션</h3><ul class="tags"><li><button type="button" data-m="find" aria-pressed="true">물건 찾기</button></li><li><button type="button" data-m="rhythm" aria-pressed="false">리듬 말하기</button></li><li><button type="button" data-m="squat_cam" aria-pressed="false">스쿼트(카메라)</button></li><li><button type="button" data-m="pushup" aria-pressed="false">푸시업(카메라)</button></li><li><button type="button" data-m="shake" aria-pressed="false">흔들기</button></li><li><button type="button" data-m="walk" aria-pressed="false">걷기</button></li><li><button type="button" data-m="squat" aria-pressed="false">스쿼트(손에 들고)</button></li></ul></div><div><h3>머리 깨우기</h3><ul class="tags"><li><button type="button" data-m="math" aria-pressed="false">수학</button></li><li><button type="button" data-m="memory" aria-pressed="false">기억력</button></li><li><button type="button" data-m="puzzle" aria-pressed="false">퍼즐</button></li><li><button type="button" data-m="quiz" aria-pressed="false">상식 퀴즈</button></li></ul></div><div><h3>손과 입 깨우기</h3><ul class="tags"><li><button type="button" data-m="typing" aria-pressed="false">따라 쓰기</button></li><li><button type="button" data-m="tap" aria-pressed="false">빨리 누르기</button></li><li><button type="button" data-m="rhythm" aria-pressed="false">리듬 말하기</button></li></ul></div><div><h3>몸 깨우기</h3><ul class="tags"><li><button type="button" data-m="walk" aria-pressed="false">걷기</button></li><li><button type="button" data-m="shake" aria-pressed="false">흔들기</button></li><li><button type="button" data-m="squat_cam" aria-pressed="false">스쿼트(카메라)</button></li><li><button type="button" data-m="squat" aria-pressed="false">스쿼트(손에 들고)</button></li><li><button type="button" data-m="pushup" aria-pressed="false">푸시업(카메라)</button></li></ul></div><div><h3>침대 밖으로</h3><ul class="tags"><li><button type="button" data-m="qr" aria-pressed="false">QR/바코드</button></li><li><button type="button" data-m="find" aria-pressed="true">물건 찾기</button></li></ul></div></div>
+    <p class="hint">미션을 누르거나 화면을 옆으로 넘겨 보세요</p>
+    <div class="groups" data-shot="img/m/ko-" data-alt=" 미션 화면" data-prev="이전 미션" data-next="다음 미션"><div class="pop"><h3>인기 미션</h3><ul class="tags"><li><button type="button" data-m="find" aria-pressed="true">물건 찾기</button></li><li><button type="button" data-m="rhythm" aria-pressed="false">리듬 말하기</button></li><li><button type="button" data-m="squat_cam" aria-pressed="false">스쿼트(카메라)</button></li><li><button type="button" data-m="pushup" aria-pressed="false">푸시업(카메라)</button></li><li><button type="button" data-m="shake" aria-pressed="false">흔들기</button></li><li><button type="button" data-m="walk" aria-pressed="false">걷기</button></li><li><button type="button" data-m="squat" aria-pressed="false">스쿼트(손에 들고)</button></li></ul></div><div><h3>머리 깨우기</h3><ul class="tags"><li><button type="button" data-m="math" aria-pressed="false">수학</button></li><li><button type="button" data-m="memory" aria-pressed="false">기억력</button></li><li><button type="button" data-m="puzzle" aria-pressed="false">퍼즐</button></li><li><button type="button" data-m="quiz" aria-pressed="false">상식 퀴즈</button></li></ul></div><div><h3>손과 입 깨우기</h3><ul class="tags"><li><button type="button" data-m="typing" aria-pressed="false">따라 쓰기</button></li><li><button type="button" data-m="tap" aria-pressed="false">빨리 누르기</button></li><li><button type="button" data-m="rhythm" aria-pressed="false">리듬 말하기</button></li></ul></div><div><h3>몸 깨우기</h3><ul class="tags"><li><button type="button" data-m="walk" aria-pressed="false">걷기</button></li><li><button type="button" data-m="shake" aria-pressed="false">흔들기</button></li><li><button type="button" data-m="squat_cam" aria-pressed="false">스쿼트(카메라)</button></li><li><button type="button" data-m="squat" aria-pressed="false">스쿼트(손에 들고)</button></li><li><button type="button" data-m="pushup" aria-pressed="false">푸시업(카메라)</button></li></ul></div><div><h3>침대 밖으로</h3><ul class="tags"><li><button type="button" data-m="qr" aria-pressed="false">QR/바코드</button></li><li><button type="button" data-m="find" aria-pressed="false">물건 찾기</button></li></ul></div></div>
   </div>
 </div></section>
 
@@ -351,18 +351,18 @@
 <script>
 (()=>{const g=document.querySelector('.groups[data-shot]'),first=document.getElementById('mission-shot');if(!g||!first)return;
 const base=g.dataset.shot,alt=g.dataset.alt,v=first.getAttribute('src').split('?')[1]||'',bs=[...g.querySelectorAll('button[data-m]')];
-const keys=[...new Set(bs.map(b=>b.dataset.m))],n=keys.length,name=k=>bs.find(b=>b.dataset.m===k).textContent;
+const keys=bs.map(b=>b.dataset.m),n=keys.length;
 const track=first.parentNode,phone=track.parentNode,stage=phone.closest('.stage'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const mk=k=>{const i=new Image(600,1067);i.decoding='async';i.alt=name(k)+alt;i.dataset.k=k;return i};
+const mk=j=>{const i=new Image(600,1067);i.decoding='async';i.alt=bs[j].textContent+alt;i.dataset.k=keys[j];return i};
 first.dataset.k=keys[0];first.removeAttribute('loading');
-const slides=keys.map((k,j)=>j?mk(k):first),all=[mk(keys[n-1]),...slides,mk(keys[0])];
+const slides=keys.map((k,j)=>j?mk(j):first),all=[mk(n-1),...slides,mk(0)];
 all.forEach(i=>{i.draggable=false});all[0].setAttribute('aria-hidden','true');all[n+1].setAttribute('aria-hidden','true');
 track.replaceChildren(...all);
 let at=1;
 const put=(anim,dx=0)=>{track.style.transition=anim&&!still?'transform .34s cubic-bezier(.2,.7,.3,1)':'none';track.style.transform=`translateX(calc(${-at*100}% + ${dx}px))`};
 const fix=()=>{if(at<1||at>n){at=at<1?n:1;put(false);track.offsetWidth}};
-const show=()=>{const k=keys[((at-1)%n+n)%n];slides.forEach((i,j)=>{i.setAttribute('aria-hidden',keys[j]!==k)});
-  bs.forEach(b=>{const on=b.dataset.m===k;b.setAttribute('aria-pressed',on);const r=b.closest('.tags');if(on&&r.scrollWidth>r.clientWidth+2)r.scrollTo({left:Math.max(0,b.parentNode.offsetLeft-r.offsetLeft-12),behavior:still?'auto':'smooth'})})};
+const show=()=>{const a=((at-1)%n+n)%n;slides.forEach((i,j)=>{i.setAttribute('aria-hidden',j!==a)});
+  bs.forEach((b,j)=>{const on=j===a;b.setAttribute('aria-pressed',on);const r=b.closest('.tags');if(on&&r.scrollWidth>r.clientWidth+2)r.scrollTo({left:Math.max(0,b.parentNode.offsetLeft-r.offsetLeft-12),behavior:still?'auto':'smooth'})})};
 const go=to=>{fix();at=to;put(true);show()};
 track.addEventListener('transitionend',fix);put(false);slides.forEach((i,j)=>{i.setAttribute('aria-hidden',j>0)});
 const btn=(c,d,label)=>{const b=document.createElement('button');b.type='button';b.className='sl-btn '+c;b.setAttribute('aria-label',label);b.innerHTML=`<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="${d<0?'M15 5l-7 7 7 7':'M9 5l7 7-7 7'}" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;b.addEventListener('click',()=>{fix();go(at+d)});stage.append(b)};
@@ -374,7 +374,7 @@ phone.addEventListener('pointermove',e=>{if(x0===null)return;const ddx=e.clientX
   if(lock>0){dx=ddx;put(false,dx)}});
 const end=()=>{if(x0===null)return;x0=null;if(lock>0){if(Math.abs(dx)>phone.clientWidth*.15)go(at+(dx<0?1:-1));else put(true)}};
 phone.addEventListener('pointerup',end);phone.addEventListener('pointercancel',end);phone.addEventListener('lostpointercapture',end);
-g.addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(!b)return;go(keys.indexOf(b.dataset.m)+1);
+g.addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(!b)return;go(bs.indexOf(b)+1);
   const r=phone.getBoundingClientRect();if(r.top<64||r.bottom>innerHeight)stage.scrollIntoView({behavior:still?'auto':'smooth',block:'nearest'})});
 const rows=[...g.querySelectorAll('.tags')];
 const cue=r=>{const p=r.parentNode,over=r.scrollWidth>r.clientWidth+2;p.classList.toggle('sw-more',over);p.classList.toggle('sw-end',!over||r.scrollLeft+r.clientWidth>=r.scrollWidth-4);p.classList.toggle('sw-moved',r.scrollLeft>4)};

@@ -262,8 +262,8 @@
     <span class="kicker" style="--k:#dcd5ff;--kt:#4a37c4">Wake-up missions</span>
     <h2>Keeps ringing until you finish</h2>
     <p class="body">There is one way to stop the alarm: finish the mission. Pick missions for each alarm, and those are the ones you get in the morning.</p>
-    <p class="hint">Tap a mission to see its screen</p>
-    <div class="groups" data-shot="../img/m/en-" data-alt=" mission screen" data-prev="Previous mission" data-next="Next mission"><div class="pop"><h3>Popular</h3><ul class="tags"><li><button type="button" data-m="find" aria-pressed="true">Find an object</button></li><li><button type="button" data-m="rhythm" aria-pressed="false">Rhythm chant</button></li><li><button type="button" data-m="squat_cam" aria-pressed="false">Squats (camera)</button></li><li><button type="button" data-m="pushup" aria-pressed="false">Push-ups (camera)</button></li><li><button type="button" data-m="shake" aria-pressed="false">Shake</button></li><li><button type="button" data-m="walk" aria-pressed="false">Walking</button></li><li><button type="button" data-m="squat" aria-pressed="false">Squats (in hand)</button></li></ul></div><div><h3>Wake your brain</h3><ul class="tags"><li><button type="button" data-m="math" aria-pressed="false">Math</button></li><li><button type="button" data-m="memory" aria-pressed="false">Memory</button></li><li><button type="button" data-m="puzzle" aria-pressed="false">Puzzle</button></li></ul></div><div><h3>Wake your hands and voice</h3><ul class="tags"><li><button type="button" data-m="typing" aria-pressed="false">Typing</button></li><li><button type="button" data-m="tap" aria-pressed="false">Fast tapping</button></li><li><button type="button" data-m="rhythm" aria-pressed="false">Rhythm chant</button></li></ul></div><div><h3>Wake your body</h3><ul class="tags"><li><button type="button" data-m="walk" aria-pressed="false">Walking</button></li><li><button type="button" data-m="shake" aria-pressed="false">Shake</button></li><li><button type="button" data-m="squat_cam" aria-pressed="false">Squats (camera)</button></li><li><button type="button" data-m="squat" aria-pressed="false">Squats (in hand)</button></li><li><button type="button" data-m="pushup" aria-pressed="false">Push-ups (camera)</button></li></ul></div><div><h3>Get out of bed</h3><ul class="tags"><li><button type="button" data-m="qr" aria-pressed="false">QR/Barcode</button></li><li><button type="button" data-m="find" aria-pressed="true">Find an object</button></li></ul></div></div>
+    <p class="hint">Tap a mission or swipe the screen</p>
+    <div class="groups" data-shot="../img/m/en-" data-alt=" mission screen" data-prev="Previous mission" data-next="Next mission"><div class="pop"><h3>Popular</h3><ul class="tags"><li><button type="button" data-m="find" aria-pressed="true">Find an object</button></li><li><button type="button" data-m="rhythm" aria-pressed="false">Rhythm chant</button></li><li><button type="button" data-m="squat_cam" aria-pressed="false">Squats (camera)</button></li><li><button type="button" data-m="pushup" aria-pressed="false">Push-ups (camera)</button></li><li><button type="button" data-m="shake" aria-pressed="false">Shake</button></li><li><button type="button" data-m="walk" aria-pressed="false">Walking</button></li><li><button type="button" data-m="squat" aria-pressed="false">Squats (in hand)</button></li></ul></div><div><h3>Wake your brain</h3><ul class="tags"><li><button type="button" data-m="math" aria-pressed="false">Math</button></li><li><button type="button" data-m="memory" aria-pressed="false">Memory</button></li><li><button type="button" data-m="puzzle" aria-pressed="false">Puzzle</button></li></ul></div><div><h3>Wake your hands and voice</h3><ul class="tags"><li><button type="button" data-m="typing" aria-pressed="false">Typing</button></li><li><button type="button" data-m="tap" aria-pressed="false">Fast tapping</button></li><li><button type="button" data-m="rhythm" aria-pressed="false">Rhythm chant</button></li></ul></div><div><h3>Wake your body</h3><ul class="tags"><li><button type="button" data-m="walk" aria-pressed="false">Walking</button></li><li><button type="button" data-m="shake" aria-pressed="false">Shake</button></li><li><button type="button" data-m="squat_cam" aria-pressed="false">Squats (camera)</button></li><li><button type="button" data-m="squat" aria-pressed="false">Squats (in hand)</button></li><li><button type="button" data-m="pushup" aria-pressed="false">Push-ups (camera)</button></li></ul></div><div><h3>Get out of bed</h3><ul class="tags"><li><button type="button" data-m="qr" aria-pressed="false">QR/Barcode</button></li><li><button type="button" data-m="find" aria-pressed="false">Find an object</button></li></ul></div></div>
   </div>
 </div></section>
 
@@ -352,18 +352,18 @@
 <script>
 (()=>{const g=document.querySelector('.groups[data-shot]'),first=document.getElementById('mission-shot');if(!g||!first)return;
 const base=g.dataset.shot,alt=g.dataset.alt,v=first.getAttribute('src').split('?')[1]||'',bs=[...g.querySelectorAll('button[data-m]')];
-const keys=[...new Set(bs.map(b=>b.dataset.m))],n=keys.length,name=k=>bs.find(b=>b.dataset.m===k).textContent;
+const keys=bs.map(b=>b.dataset.m),n=keys.length;
 const track=first.parentNode,phone=track.parentNode,stage=phone.closest('.stage'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const mk=k=>{const i=new Image(600,1067);i.decoding='async';i.alt=name(k)+alt;i.dataset.k=k;return i};
+const mk=j=>{const i=new Image(600,1067);i.decoding='async';i.alt=bs[j].textContent+alt;i.dataset.k=keys[j];return i};
 first.dataset.k=keys[0];first.removeAttribute('loading');
-const slides=keys.map((k,j)=>j?mk(k):first),all=[mk(keys[n-1]),...slides,mk(keys[0])];
+const slides=keys.map((k,j)=>j?mk(j):first),all=[mk(n-1),...slides,mk(0)];
 all.forEach(i=>{i.draggable=false});all[0].setAttribute('aria-hidden','true');all[n+1].setAttribute('aria-hidden','true');
 track.replaceChildren(...all);
 let at=1;
 const put=(anim,dx=0)=>{track.style.transition=anim&&!still?'transform .34s cubic-bezier(.2,.7,.3,1)':'none';track.style.transform=`translateX(calc(${-at*100}% + ${dx}px))`};
 const fix=()=>{if(at<1||at>n){at=at<1?n:1;put(false);track.offsetWidth}};
-const show=()=>{const k=keys[((at-1)%n+n)%n];slides.forEach((i,j)=>{i.setAttribute('aria-hidden',keys[j]!==k)});
-  bs.forEach(b=>{const on=b.dataset.m===k;b.setAttribute('aria-pressed',on);const r=b.closest('.tags');if(on&&r.scrollWidth>r.clientWidth+2)r.scrollTo({left:Math.max(0,b.parentNode.offsetLeft-r.offsetLeft-12),behavior:still?'auto':'smooth'})})};
+const show=()=>{const a=((at-1)%n+n)%n;slides.forEach((i,j)=>{i.setAttribute('aria-hidden',j!==a)});
+  bs.forEach((b,j)=>{const on=j===a;b.setAttribute('aria-pressed',on);const r=b.closest('.tags');if(on&&r.scrollWidth>r.clientWidth+2)r.scrollTo({left:Math.max(0,b.parentNode.offsetLeft-r.offsetLeft-12),behavior:still?'auto':'smooth'})})};
 const go=to=>{fix();at=to;put(true);show()};
 track.addEventListener('transitionend',fix);put(false);slides.forEach((i,j)=>{i.setAttribute('aria-hidden',j>0)});
 const btn=(c,d,label)=>{const b=document.createElement('button');b.type='button';b.className='sl-btn '+c;b.setAttribute('aria-label',label);b.innerHTML=`<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="${d<0?'M15 5l-7 7 7 7':'M9 5l7 7-7 7'}" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;b.addEventListener('click',()=>{fix();go(at+d)});stage.append(b)};
@@ -375,7 +375,7 @@ phone.addEventListener('pointermove',e=>{if(x0===null)return;const ddx=e.clientX
   if(lock>0){dx=ddx;put(false,dx)}});
 const end=()=>{if(x0===null)return;x0=null;if(lock>0){if(Math.abs(dx)>phone.clientWidth*.15)go(at+(dx<0?1:-1));else put(true)}};
 phone.addEventListener('pointerup',end);phone.addEventListener('pointercancel',end);phone.addEventListener('lostpointercapture',end);
-g.addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(!b)return;go(keys.indexOf(b.dataset.m)+1);
+g.addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(!b)return;go(bs.indexOf(b)+1);
   const r=phone.getBoundingClientRect();if(r.top<64||r.bottom>innerHeight)stage.scrollIntoView({behavior:still?'auto':'smooth',block:'nearest'})});
 const rows=[...g.querySelectorAll('.tags')];
 const cue=r=>{const p=r.parentNode,over=r.scrollWidth>r.clientWidth+2;p.classList.toggle('sw-more',over);p.classList.toggle('sw-end',!over||r.scrollLeft+r.clientWidth>=r.scrollWidth-4);p.classList.toggle('sw-moved',r.scrollLeft>4)};
