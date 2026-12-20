@@ -257,7 +257,7 @@
 </div></section>
 
 <section class="row missions" id="missions"><div class="wrap">
-  <div class="stage"><div class="phone"><img id="mission-shot" src="img/m/ko-find.webp?v=2" width="600" height="1067" alt="물건 찾기 미션 화면" loading="lazy" decoding="async"></div></div>
+  <div class="stage"><div class="phone"><img id="mission-shot" src="img/m/ko-find.webp?v=3" width="600" height="1067" alt="물건 찾기 미션 화면" loading="lazy" decoding="async"></div></div>
   <div class="mtext">
     <span class="kicker" style="--k:#dcd5ff;--kt:#4a37c4">기상 미션</span>
     <h2>미션을 안 하면 계속 울려요</h2>
@@ -359,9 +359,9 @@
 (()=>{const g=document.querySelector('.groups[data-shot]'),img=document.getElementById('mission-shot');if(!g||!img)return;
 const base=g.dataset.shot,alt=g.dataset.alt,bs=[...g.querySelectorAll('button[data-m]')];
 g.addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(!b)return;const k=b.dataset.m;
-img.src=base+k+'.webp?v=2';img.alt=b.textContent+alt;bs.forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===k));
+img.src=base+k+'.webp?v=3';img.alt=b.textContent+alt;bs.forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===k));
 const r=img.getBoundingClientRect();if(r.top<64||r.bottom>innerHeight)img.closest('.stage').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest'})});
-const io=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;io.disconnect();new Set(bs.map(b=>b.dataset.m)).forEach(k=>{new Image().src=base+k+'.webp?v=2'})},{rootMargin:'600px'});io.observe(g)})();
+const io=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;io.disconnect();new Set(bs.map(b=>b.dataset.m)).forEach(k=>{new Image().src=base+k+'.webp?v=3'})},{rootMargin:'600px'});io.observe(g)})();
 </script>
 </body>
 </html>
