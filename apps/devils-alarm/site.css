@@ -115,6 +115,7 @@ td.them{color:var(--sub)}
 .plans h3{font-size:clamp(24px,2.6vw,28px);font-weight:900;letter-spacing:-.03em;color:var(--on)}
 .plans p{margin-top:6px;color:var(--sub);font-size:16px}
 .plans .price{margin-top:2px;color:var(--red);font-size:clamp(30px,3.6vw,40px);font-weight:900;letter-spacing:-.03em;line-height:1.2}
+.plans .free{grid-column:1/-1;text-align:center}
 .price-note{margin-top:18px;font-size:14px;color:var(--on);opacity:.7}
 @media(max-width:760px){.plans{grid-template-columns:1fr}}
 .faq .wrap{max-width:820px}
