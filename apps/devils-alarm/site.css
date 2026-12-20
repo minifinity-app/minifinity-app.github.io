@@ -24,7 +24,7 @@ ul,ol{list-style:none;padding:0}
 
 /* 첫 화면 */
 .hero{background:linear-gradient(180deg,var(--mint) 0%,var(--mint2) 100%);overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:32px;align-items:end}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:32px;align-items:center}
 .hero-text{align-self:center;padding-block:72px 88px}
 h1{font-weight:900}
 .shout{display:block;font-weight:900;color:var(--red);font-size:clamp(58px,9.4vw,118px);line-height:1.04;letter-spacing:-.035em}
@@ -35,8 +35,12 @@ h1{font-weight:900}
 .cta .pill{font-size:17px;padding:15px 26px}
 .pill svg{flex:none}
 .cta .spec{flex-basis:100%;margin:0;font-size:14px;font-weight:600;color:var(--on);opacity:.62}
-.hero-stage{position:relative;padding-top:36px}
-.hero-devil{position:relative;z-index:2;width:min(330px,74%);margin:0 auto -34px;animation:bob 3.2s ease-in-out infinite}
+.hero-stage{position:relative;padding-block:40px 64px}
+.hero-devil{position:relative;z-index:2;width:min(260px,62%);margin:0 auto -28px;animation:bob 3.2s ease-in-out infinite}
+/* 소개 영상 자리: 9:16 */
+.hero-video{position:relative;width:min(292px,70%);margin-inline:auto;aspect-ratio:9/16;border:8px solid var(--ink);border-radius:38px;background:#f2f3f7;overflow:hidden;box-shadow:0 34px 60px -24px rgba(5,39,27,.5)}
+.hero-video img{width:100%;height:auto;clip-path:inset(0 0 6% 0)} /* 영상 전 임시 화면: 잘린 + 버튼 숨김 */
+.hero-video video{display:block;width:100%;height:100%;object-fit:cover}
 @keyframes bob{50%{transform:translateY(-10px)}}
 
 /* 폰 */
@@ -142,7 +146,8 @@ details a{color:#0a7a56;font-weight:700}
   .hero .wrap,.row .wrap{grid-template-columns:1fr}
   .hero-text{padding-block:44px 8px;text-align:center}
   .lead{margin-inline:auto}.cta{justify-content:center}
-  .hero-stage{padding-top:20px}
+  .hero-stage{padding-block:8px 56px}
+  .hero-devil{width:min(220px,56vw)}.hero-video{width:min(252px,64vw)}
   .row .wrap>div:not(.stage){order:-1}
   .row.flip .stage{order:0}
   .stage{border-radius:36px;padding:40px 16px 0}
