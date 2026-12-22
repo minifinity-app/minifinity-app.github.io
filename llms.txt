@@ -89,7 +89,7 @@
 
 ### 안내 페이지
 
-- [소개 페이지](https://minifinity-app.github.io/apps/devils-alarm/): 미션, 기능, 사용 순서, 자주 묻는 질문 11개
+- [소개 페이지](https://minifinity-app.github.io/apps/devils-alarm/): 미션, 기능, 이용권 가격, 자주 묻는 질문 12개
 - [English page](https://minifinity-app.github.io/apps/devils-alarm/en/)
 - [개인정보 처리방침](https://minifinity-app.github.io/apps/devils-alarm/privacy/): 한국어와 영어
 
