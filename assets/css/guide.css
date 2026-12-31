@@ -64,6 +64,8 @@ article p.g-answer { color: var(--ink); }
 .g-badge { flex: none; }
 
 /* 바닥 */
+.g-source { margin-top: 40px; font-size: 15px; line-height: 1.7; color: var(--slate); }
+.g-source a { color: var(--slate); text-decoration: underline; text-underline-offset: 3px; }
 .g-foot { background: var(--mist); padding-block: 36px; font-size: 15px; color: var(--slate); }
 .g-foot ul { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 .g-foot a { color: var(--slate); }
