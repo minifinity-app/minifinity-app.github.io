@@ -298,7 +298,10 @@ button { font: inherit; color: inherit; }
 @media (max-width: 599px) {
   :root { --gutter: 20px; }
   body { font-size: 16px; }
-  .brand span { display: none; }
+  .site-head { gap: 12px; }
+  .brand { gap: 10px; font-size: 15px; line-height: 1.3; }
+  .brand span { text-wrap: balance; }
+  .head-cta { flex: none; }
   .lead, .closing p { font-size: 17px; }
   .rows { padding: 4px 20px; }
   .rows--plain { padding: 0; }
