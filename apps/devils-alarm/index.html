@@ -23,9 +23,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/icon-64.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" as="image" href="video/ko.webp?v=1" type="image/webp" fetchpriority="high">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=d814fba8">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -228,6 +229,7 @@
  ]
 }
 </script>
+<style id="mf-foot-css">footer.mf-foot{display:block;margin:0;padding:36px 0 56px;border-top:1px solid #e5e8eb;background:none;color:#5b6472;font-size:15px;line-height:1.6;letter-spacing:0;text-align:left}footer.mf-foot.in{margin-top:56px;padding-bottom:24px}.mf-foot ul{list-style:none;margin:0;padding:0}.mf-foot li{margin:0;padding:0;font-size:15px;color:inherit}.mf-foot a{color:inherit;font-weight:400;text-decoration:none}.mf-foot a:hover{text-decoration:underline;text-underline-offset:3px}.mf-foot strong,.mf-foot strong a{color:#191f28;font-weight:700}.mf-sns{display:flex;gap:12px;margin-bottom:22px}.mf-sns a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#f0f1f3}.mf-sns a:hover{background:#e3e6ea}.mf-sns img{display:block;width:24px;height:24px;border-radius:0}.mf-cols{display:flex;flex-wrap:wrap;gap:24px 64px}.mf-cols li a{display:inline-block;padding:3px 0}.mf-biz strong{font-size:17px}.mf-foot .mf-fine{margin:24px 0 0;max-width:none;font-size:13px;color:#6b7482}@media(max-width:760px){.mf-cols{flex-direction:column;gap:20px}}</style>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -245,8 +247,9 @@
     <div class="cta"><span class="pill">Google Play 출시 예정</span><p class="spec">무료 · Android 9 이상 · 로그인 없음</p></div>
   </div>
   <div class="hero-stage">
-    <img class="hero-devil" src="img/devil.webp" width="488" height="305" alt="빨간 종과 박쥐 날개가 달린 까만 젤리 악마 캐릭터" fetchpriority="high">
-    <div class="hero-video"><img src="img/ko-home.webp" width="660" height="960" alt="악마의 알람 앱 첫 화면" fetchpriority="high"></div>
+    <div class="hero-video"><video id="intro-video" src="video/ko.mp4?v=2" poster="video/ko.webp?v=1" width="720" height="1280" autoplay muted loop playsinline preload="auto" tabindex="0" aria-label="악마의 알람 소개 영상"></video>
+      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+      <button type="button" class="sound" aria-pressed="false"><svg class="sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5h4l5-4.5v14l-5-4.5H3z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg><svg class="sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5h4l5-4.5v14l-5-4.5H3z"/><path d="M16 9a4.5 4.5 0 0 1 0 6M18.8 6.2a8.5 8.5 0 0 1 0 11.6"/></svg><span data-off="소리 꺼짐" data-on="소리 켜짐">소리 꺼짐</span></button></div>
   </div>
 </div></div>
 
@@ -332,14 +335,14 @@
   <div><p class="shout"><span>무! 조! 건!</span> <span>일! 어! 나!</span></p><div class="cta"><span class="pill">Google Play 출시 예정</span></div></div>
 </div></div></section>
 </main>
-<footer class="foot"><div class="wrap">
-  <ul>
-    <li><strong><a href="https://minifinity-app.github.io/" aria-label="Minifinity 홈">Minifinity</a></strong></li>
-    <li>대표 김수현</li>
-    <li>문의 <a href="mailto:minifinity.app@gmail.com">minifinity.app@gmail.com</a></li>
-  </ul>
-  <ul><li><a href="privacy/">개인정보 처리방침</a></li></ul>
-  <p class="fine">Android와 Google Play는 Google LLC의 상표입니다.</p>
+<footer class="mf-foot"><div class="wrap">
+<div class="mf-sns"><a href="https://www.instagram.com/minifinity.app" aria-label="Instagram" target="_blank" rel="noopener"><img src="/assets/img/instagram.png" alt="" width="24" height="24" loading="lazy" decoding="async"></a><a href="https://www.threads.com/@minifinity.app" aria-label="Threads" target="_blank" rel="noopener"><img src="/assets/img/threads.png" alt="" width="24" height="24" loading="lazy" decoding="async"></a><a href="https://www.youtube.com/@Minifinity-i3r" aria-label="YouTube" target="_blank" rel="noopener"><img src="/assets/img/youtube.png" alt="" width="24" height="24" loading="lazy" decoding="async"></a></div>
+<div class="mf-cols">
+  <ul class="mf-biz"><li><strong><a href="/">Minifinity</a></strong></li><li>대표 김수현</li><li>문의 <a href="mailto:minifinity.app@gmail.com">minifinity.app@gmail.com</a></li></ul>
+  <ul><li><strong>사용 가이드</strong></li><li><a href="/apps/korean-bluetooth-keyboard/guide/">키보드·마우스 사용 가이드</a></li><li><a href="/apps/korean-bluetooth-keyboard/guide/phone-bluetooth-keyboard/">휴대폰을 블루투스 키보드로 쓰는 법</a></li></ul>
+  <ul><li><strong>개인정보 처리방침</strong></li><li><a href="https://minifinity-app.github.io/bluetooth-hid-privacy-policy/">키보드·마우스</a></li><li><a href="/apps/devils-alarm/privacy/">악마의 알람</a></li><li><a href="/apps/pushup/privacy/">푸시업 카운터</a></li></ul>
+</div>
+<p class="mf-fine">Android, Google Play 및 Google Play 로고는 Google LLC의 상표입니다.</p>
 </div></footer>
 <script>
 (()=>{const g=document.querySelector('.groups[data-shot]'),first=document.getElementById('mission-shot');if(!g||!first)return;
@@ -378,6 +381,12 @@ addEventListener('resize',()=>rows.forEach(cue));
 let shown=false;const io=new IntersectionObserver(es=>{const e=es[0];if(!e.isIntersecting)return;
   if(!shown){shown=true;all.forEach(i=>{if(!i.getAttribute('src'))i.src=base+i.dataset.k+'.webp?'+v})}
   if(e.intersectionRatio>.5){io.disconnect();if(still)return;rows.filter(r=>r.parentNode.classList.contains('sw-more')).forEach((r,j)=>{setTimeout(()=>{r.scrollTo({left:56,behavior:'smooth'});setTimeout(()=>r.scrollTo({left:0,behavior:'smooth'}),520)},250+j*140)})}},{rootMargin:'300px 0px 0px 0px',threshold:[0,.55]});io.observe(g)})();
+(()=>{const v=document.getElementById('intro-video');if(!v)return;const box=v.parentNode,b=box.querySelector('.sound'),l=b.querySelector('span');
+const mark=()=>box.classList.toggle('is-paused',v.paused);v.addEventListener('play',mark);v.addEventListener('pause',mark);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}mark();
+const pp=()=>{if(v.paused){const p=v.play();if(p)p.catch(mark)}else v.pause()};
+v.addEventListener('click',pp);v.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();pp()}});
+b.addEventListener('click',()=>{v.muted=!v.muted;b.setAttribute('aria-pressed',!v.muted);l.textContent=v.muted?l.dataset.off:l.dataset.on;if(!v.muted&&v.paused)pp()})})();
 </script>
 </body>
 </html>

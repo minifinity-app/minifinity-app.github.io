@@ -35,12 +35,15 @@ h1{font-weight:900}
 .cta .pill{font-size:17px;padding:15px 26px}
 .pill svg{flex:none}
 .cta .spec{flex-basis:100%;margin:0;font-size:14px;font-weight:600;color:var(--on);opacity:.62}
-.hero-stage{position:relative;padding-block:40px 64px}
-.hero-devil{position:relative;z-index:2;width:min(260px,62%);margin:0 auto -28px;animation:bob 3.2s ease-in-out infinite}
-/* 소개 영상 자리: 9:16 */
-.hero-video{position:relative;width:min(292px,70%);margin-inline:auto;aspect-ratio:9/16;border:8px solid var(--ink);border-radius:38px;background:#f2f3f7;overflow:hidden;box-shadow:0 34px 60px -24px rgba(5,39,27,.5)}
-.hero-video img{width:100%;height:auto;clip-path:inset(0 0 6% 0)} /* 잘린 + 버튼 숨김 */
-.hero-video video{display:block;width:100%;height:100%;object-fit:cover}
+.head:has(+main>.hero){background:var(--mint);backdrop-filter:none;border-bottom-color:transparent}.head:has(+main>.hero) :is(.nav,.lang){color:var(--on);border-color:rgba(5,39,27,.28)}
+.hero-stage{padding-block:40px 80px}
+/* 소개 영상: 키보드 소개 페이지와 같은 방식. 소리 없이 바로 재생, 단추로 소리를 켠다 */
+.hero-video{position:relative;width:360px;max-width:100%;margin-inline:auto;padding-top:44px;border-radius:28px;background:#000;overflow:hidden;box-shadow:0 40px 70px -30px rgba(5,39,27,.6)} /* 영상 위 검은 띠에 소리 단추를 둔다 */
+.hero-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;cursor:pointer}
+.play{position:absolute;left:50%;top:50%;display:none;place-items:center;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(21,24,29,.55);pointer-events:none}
+.play svg{width:34px;height:34px;margin-left:4px;fill:#fff}.is-paused .play{display:grid}
+.sound{position:absolute;right:12px;top:12px;display:flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:8px 14px 8px 10px;background:#3a3f49;color:#fff;font:inherit;font-size:14px;font-weight:700;line-height:1.4;cursor:pointer}
+.sound svg{width:20px;height:20px}.sound .sound-on,.sound[aria-pressed=true] .sound-off{display:none}.sound[aria-pressed=true] .sound-on{display:block}
 @keyframes bob{50%{transform:translateY(-10px)}}
 
 /* 폰 */
@@ -191,10 +194,11 @@ details a{color:#0a7a56;font-weight:700}
 @media(max-width:760px){
   section{padding-block:72px}
   .hero .wrap,.row .wrap{grid-template-columns:1fr}
-  .hero-text{padding-block:44px 8px;text-align:center}
+  .hero-text{padding-block:12px 56px;text-align:center}
   .lead{margin-inline:auto}.cta{justify-content:center}
-  .hero-stage{padding-block:8px 56px}
-  .hero-devil{width:min(220px,56vw)}.hero-video{width:min(252px,64vw)}
+  .hero-stage{order:-1;padding-block:20px 0}
+  .hero-video{width:fit-content;padding-top:36px}.hero-video video{width:auto;max-width:100%;height:min(66svh,600px)}
+  .sound{right:8px;top:8px;gap:4px;padding:5px 10px 5px 7px;font-size:12px}.sound svg{width:16px;height:16px}
   .row .wrap>div:not(.stage){order:-1}
   .row.flip .stage{order:0}
   .stage{border-radius:36px;padding:40px 16px 0}
@@ -211,7 +215,7 @@ details a{color:#0a7a56;font-weight:700}
   summary{padding:18px 18px;font-size:17px}details p{padding:0 18px 20px;font-size:16px}
 }
 @keyframes nudge{0%,60%,100%{transform:none}30%{transform:translateX(4px)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.more-btn{animation:none!important}.hero-devil,.pro-devil{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.more-btn{animation:none!important}.pro-devil{animation:none}}
 html[lang=en] .shout{font-size:clamp(44px,6.6vw,84px)}html[lang=en] .shout span{white-space:nowrap}
 html[lang=en] .end .shout{font-size:clamp(36px,5vw,60px)}
 @media(max-width:420px){.facts dd{font-size:18px}}
